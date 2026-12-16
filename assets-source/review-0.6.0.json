@@ -1,0 +1,281 @@
+{
+  "schema": 1,
+  "version": "0.6.0",
+  "reviewDate": "2026-10-22",
+  "status": "retained_existing_art",
+  "pixelsChanged": false,
+  "scope": "Broker portraits/event exports and Tally icons visually inspected. Catalogue/armament art and geometry remain byte-identical to human-approved 0.5.1.",
+  "humanApproval": "Original exact-hash approval scopes retained. This inventory grants no new human/native acceptance.",
+  "assets": [
+    {
+      "path": "mod/gfx/oe_050.png",
+      "sha256": "5d754d4d5e9536424d2db8dabd0d1f981ef48126415d552926a71709018a3ec6",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/events/oe_broker.png",
+      "sha256": "270fd96fd77e6efb5f3a80ff1bd972bbec828cc49bd3264db4b31388ceba6e85",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/events/oe_wayfinder.png",
+      "sha256": "3c7c77bc2ac7cd3ffbbd5c17c86e72c92a905977ebac9cbe875a12ae43c8525e",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/icons/oe_tally.png",
+      "sha256": "2ab040b0a938b94a104e69af0b26d3f49d05ae29f46fd82915f21f5e7b644a2a",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/balanced_strapping_70x70.png",
+      "sha256": "21a93a184afbacea3b5cb6e706ca3bbf730b920af06b9f116c9dbecf0b5d0ecd",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/bitter_courage_70x70.png",
+      "sha256": "bde11564f10e2a798a58b93a5065b42132b02d9d6b0f0bc97d1097706dcaf12f",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/blackwood_bow.png",
+      "sha256": "dd57ca5011325d3241efa3afd7f788ee6e9f4693f651ea9e527abd5c1325f21d",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/blackwood_bow_70x70.png",
+      "sha256": "b2b1a528301cfe48e982e6e38e83dc23ee04ec26f54d66aaaaa376980540f6aa",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/broadhead_javelins.png",
+      "sha256": "0d978684a96e42be5c93682b3bb7f24dca1be6b7dda8ef98f85c97c636dbe348",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/broadhead_javelins_70x70.png",
+      "sha256": "84f3a6a0d61ae6aa4b005f1d5447acaa0444f20952313a5854d41dc26729fec8",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/butted_plates_70x70.png",
+      "sha256": "90be79a85c20b88c2b5b5d6a5bf4484ae5b34100cadd850fa0ab2eeaeaa82f40",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/cartmans_hanger.png",
+      "sha256": "1204eea834edb40c3e4956384d10cde33ae1eecb1990c7d0e577149ec443a9c7",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/cartmans_hanger_70x70.png",
+      "sha256": "a814a3f98c2a68fe9b63a3461e486508f08ecf48f5806b2c87f885404130d974",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/close_cast_net.png",
+      "sha256": "61681971c5ab10b097496ca4bfcf1757d5af46d944fcdc22573718225d4823bf",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/close_cast_net_70x70.png",
+      "sha256": "ce85eae339714359b65afe861a010885243d920da35f62de89aca18ec47fc2e7",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/counterweight_mace.png",
+      "sha256": "3d1d342329f518e819b7e161d18c65aa2634fea626f7cde44a19dc1d1128a78f",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/counterweight_mace_70x70.png",
+      "sha256": "255658626522a7f9db504670fd8af71b06563a0fc0ff0ed8ac31db4d3c47c706",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/cross_stitched_lining_70x70.png",
+      "sha256": "637777679bf524d6f6fe5f0b8d64bbcdd42dc9e3a7da13c065a60f30400822fa",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/guards_cordial_70x70.png",
+      "sha256": "13af3ea74ffdb3465ee5e94362647e73bc658cf74a7bca9cf346fabfd8f7192a",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/long_breath_70x70.png",
+      "sha256": "41ea1a9cf84c6719bc4e365e50f0f888413b7cd1b52d9aa49def085ea67fd190",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/longpoint_spear.png",
+      "sha256": "cb2fcebaba60822365faed8a84a71e01864c1c9ff9fe24c58903cf6d43db8a96",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/longpoint_spear_70x70.png",
+      "sha256": "54a55cede4870ee6b0cc6d369f7a4a867f96e97896177420a5c95a902c35a82b",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/mail_gussets_70x70.png",
+      "sha256": "f21569012e20b99dd91c9519ed3923ec934ccf185011bc4f1f7b886098ce9e36",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/narrowbit_axe.png",
+      "sha256": "ef1eedecc47921af91fe70e4f23045847664421978039bab6fe4adc872aa8b40",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/narrowbit_axe_70x70.png",
+      "sha256": "9aa74a794c31aeedb1f1cd83fba1466ccee4d5b56cae3621f1a2d2ca73175609",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/narrowblade.png",
+      "sha256": "b45db8866b27b1784316b497133ddd241373bd0f68e8ba2995b07b1b5b20ff97",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/narrowblade_70x70.png",
+      "sha256": "9415a0992fa6f52c8bbe1757aa6b482740736a20ecf868284a90c46563db04c5",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/quick_smoke_pot.png",
+      "sha256": "2537fa7c73b7e441d3c80748add9b09eddf3be523c458b13f89af86bf771e12e",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/quick_smoke_pot_70x70.png",
+      "sha256": "5f94dd5fded2257c05cb710d511a96849ed760458ac601b0033953d2f0b729fb",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/rivet_hammer.png",
+      "sha256": "9a5a7cfd85d6284572997dd3ea10d3cbe07ec1998042c6d3d8d3cc77711e144d",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/rivet_hammer_70x70.png",
+      "sha256": "e6ad9792d9f9c64ceee26353bc52581c3e42ebc1ec779d72ab2d61e9655a5566",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/runners_padding_70x70.png",
+      "sha256": "a8f05641f77a06ea708c7bb67d499c27b892820331d91fb7eb38db43703391b2",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/seamknife.png",
+      "sha256": "9c99162a0d59916333cf384c16751b871097d723310bee2c6f89f75d7cd5cfec",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/seamknife_70x70.png",
+      "sha256": "13822aa7530ce352e0d3489acecb4ae2b19a6994df6719fca754ac6216485add",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/split_link_flail.png",
+      "sha256": "da08d1055bac7a878e1592a3631ac2a4fbad0a13ce91d45db6ef054ac241e3a3",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/split_link_flail_70x70.png",
+      "sha256": "c6ba0d2544f82ff8c43e23733cc2267b7e1185a2b162907f3d62f04ced6d24b9",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/stillhand_draught_70x70.png",
+      "sha256": "ecf2fc36eae767bb9acb56ebd1ccb50f9e92a2db8c6f3fabd9742c0a72a2cca8",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/travellers_crossbow.png",
+      "sha256": "a7b838a44d0c7da4c269aa8b4cf2a1e88da955aec3776c2746ecbd2732fec181",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/travellers_crossbow_70x70.png",
+      "sha256": "35fe187b911eca3ec5e635c9dc3bf43c31ddb181266d3e770d1d3fb6e78fc192",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/watch_hook.png",
+      "sha256": "3881758d2a3b5596d1054e94a3c750d5837df62ccafa9731e646a8c132901bd9",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/watch_hook_70x70.png",
+      "sha256": "1b8e37815e30c16e8520f4c1444708ede133cd2b336638a29874cc44f3c7722e",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/waxed_quilting_70x70.png",
+      "sha256": "36711ad31de009aeba17fbd6b468b892ca4f0b8d589a57a02b05804198bf48f3",
+      "disposition": "retain",
+      "review": "Exact approved/tested baseline bytes retained; no new visual approval claimed."
+    },
+    {
+      "path": "mod/gfx/ui/old_exchange/oe_broker_420.png",
+      "sha256": "052f4762af7fb6101c0e7a86f37abe991edf09463ecadbde1c5b19520a4219d5",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/old_exchange/oe_tally_64.png",
+      "sha256": "e1e97f8336a3b0fa5f9ffb62c7fc454cd2a40dcfaac7c9d7284257079ae6dc92",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    },
+    {
+      "path": "mod/gfx/ui/old_exchange/oe_wayfinder_420.png",
+      "sha256": "dc4a14158cb8e74e537f282ece8e4fcd7eb1b489cd286a0bb235edb8cc4e6bbe",
+      "disposition": "retain",
+      "review": "Visually inspected existing export: readable silhouette/portrait and appropriate context."
+    }
+  ]
+}

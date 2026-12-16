@@ -1,0 +1,736 @@
+{
+  "version": "0.6.2",
+  "status": "offline-browser-preview; native acceptance pending",
+  "package": "mod_old_exchange_0_6_2_preview.zip",
+  "sha256": "03f6948dfaac6df0f9e339fe3fc2e224416ae62b526354332e4aefece401a6ec",
+  "files": [
+    {
+      "source": "mod/brushes/oe_050.brush",
+      "source_sha256": "13178effd0e70777282afd832abe6e9bbaa4dc9bc2f43aaed1c32b22839206a8",
+      "path": "brushes/oe_050.brush",
+      "sha256": "13178effd0e70777282afd832abe6e9bbaa4dc9bc2f43aaed1c32b22839206a8"
+    },
+    {
+      "source": "mod/gfx/oe_050.png",
+      "source_sha256": "5d754d4d5e9536424d2db8dabd0d1f981ef48126415d552926a71709018a3ec6",
+      "path": "gfx/oe_050.png",
+      "sha256": "5d754d4d5e9536424d2db8dabd0d1f981ef48126415d552926a71709018a3ec6"
+    },
+    {
+      "source": "mod/gfx/ui/events/oe_broker.png",
+      "source_sha256": "270fd96fd77e6efb5f3a80ff1bd972bbec828cc49bd3264db4b31388ceba6e85",
+      "path": "gfx/ui/events/oe_broker.png",
+      "sha256": "270fd96fd77e6efb5f3a80ff1bd972bbec828cc49bd3264db4b31388ceba6e85"
+    },
+    {
+      "source": "mod/gfx/ui/events/oe_wayfinder.png",
+      "source_sha256": "3c7c77bc2ac7cd3ffbbd5c17c86e72c92a905977ebac9cbe875a12ae43c8525e",
+      "path": "gfx/ui/events/oe_wayfinder.png",
+      "sha256": "3c7c77bc2ac7cd3ffbbd5c17c86e72c92a905977ebac9cbe875a12ae43c8525e"
+    },
+    {
+      "source": "mod/gfx/ui/icons/oe_tally.png",
+      "source_sha256": "2ab040b0a938b94a104e69af0b26d3f49d05ae29f46fd82915f21f5e7b644a2a",
+      "path": "gfx/ui/icons/oe_tally.png",
+      "sha256": "2ab040b0a938b94a104e69af0b26d3f49d05ae29f46fd82915f21f5e7b644a2a"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/balanced_strapping_70x70.png",
+      "source_sha256": "21a93a184afbacea3b5cb6e706ca3bbf730b920af06b9f116c9dbecf0b5d0ecd",
+      "path": "gfx/ui/items/old_exchange/balanced_strapping_70x70.png",
+      "sha256": "21a93a184afbacea3b5cb6e706ca3bbf730b920af06b9f116c9dbecf0b5d0ecd"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/bitter_courage_70x70.png",
+      "source_sha256": "bde11564f10e2a798a58b93a5065b42132b02d9d6b0f0bc97d1097706dcaf12f",
+      "path": "gfx/ui/items/old_exchange/bitter_courage_70x70.png",
+      "sha256": "bde11564f10e2a798a58b93a5065b42132b02d9d6b0f0bc97d1097706dcaf12f"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/blackwood_bow.png",
+      "source_sha256": "dd57ca5011325d3241efa3afd7f788ee6e9f4693f651ea9e527abd5c1325f21d",
+      "path": "gfx/ui/items/old_exchange/blackwood_bow.png",
+      "sha256": "dd57ca5011325d3241efa3afd7f788ee6e9f4693f651ea9e527abd5c1325f21d"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/blackwood_bow_70x70.png",
+      "source_sha256": "b2b1a528301cfe48e982e6e38e83dc23ee04ec26f54d66aaaaa376980540f6aa",
+      "path": "gfx/ui/items/old_exchange/blackwood_bow_70x70.png",
+      "sha256": "b2b1a528301cfe48e982e6e38e83dc23ee04ec26f54d66aaaaa376980540f6aa"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/broadhead_javelins.png",
+      "source_sha256": "0d978684a96e42be5c93682b3bb7f24dca1be6b7dda8ef98f85c97c636dbe348",
+      "path": "gfx/ui/items/old_exchange/broadhead_javelins.png",
+      "sha256": "0d978684a96e42be5c93682b3bb7f24dca1be6b7dda8ef98f85c97c636dbe348"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/broadhead_javelins_70x70.png",
+      "source_sha256": "84f3a6a0d61ae6aa4b005f1d5447acaa0444f20952313a5854d41dc26729fec8",
+      "path": "gfx/ui/items/old_exchange/broadhead_javelins_70x70.png",
+      "sha256": "84f3a6a0d61ae6aa4b005f1d5447acaa0444f20952313a5854d41dc26729fec8"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/butted_plates_70x70.png",
+      "source_sha256": "90be79a85c20b88c2b5b5d6a5bf4484ae5b34100cadd850fa0ab2eeaeaa82f40",
+      "path": "gfx/ui/items/old_exchange/butted_plates_70x70.png",
+      "sha256": "90be79a85c20b88c2b5b5d6a5bf4484ae5b34100cadd850fa0ab2eeaeaa82f40"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/cartmans_hanger.png",
+      "source_sha256": "1204eea834edb40c3e4956384d10cde33ae1eecb1990c7d0e577149ec443a9c7",
+      "path": "gfx/ui/items/old_exchange/cartmans_hanger.png",
+      "sha256": "1204eea834edb40c3e4956384d10cde33ae1eecb1990c7d0e577149ec443a9c7"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/cartmans_hanger_70x70.png",
+      "source_sha256": "a814a3f98c2a68fe9b63a3461e486508f08ecf48f5806b2c87f885404130d974",
+      "path": "gfx/ui/items/old_exchange/cartmans_hanger_70x70.png",
+      "sha256": "a814a3f98c2a68fe9b63a3461e486508f08ecf48f5806b2c87f885404130d974"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/close_cast_net.png",
+      "source_sha256": "61681971c5ab10b097496ca4bfcf1757d5af46d944fcdc22573718225d4823bf",
+      "path": "gfx/ui/items/old_exchange/close_cast_net.png",
+      "sha256": "61681971c5ab10b097496ca4bfcf1757d5af46d944fcdc22573718225d4823bf"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/close_cast_net_70x70.png",
+      "source_sha256": "ce85eae339714359b65afe861a010885243d920da35f62de89aca18ec47fc2e7",
+      "path": "gfx/ui/items/old_exchange/close_cast_net_70x70.png",
+      "sha256": "ce85eae339714359b65afe861a010885243d920da35f62de89aca18ec47fc2e7"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/counterweight_mace.png",
+      "source_sha256": "3d1d342329f518e819b7e161d18c65aa2634fea626f7cde44a19dc1d1128a78f",
+      "path": "gfx/ui/items/old_exchange/counterweight_mace.png",
+      "sha256": "3d1d342329f518e819b7e161d18c65aa2634fea626f7cde44a19dc1d1128a78f"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/counterweight_mace_70x70.png",
+      "source_sha256": "255658626522a7f9db504670fd8af71b06563a0fc0ff0ed8ac31db4d3c47c706",
+      "path": "gfx/ui/items/old_exchange/counterweight_mace_70x70.png",
+      "sha256": "255658626522a7f9db504670fd8af71b06563a0fc0ff0ed8ac31db4d3c47c706"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/cross_stitched_lining_70x70.png",
+      "source_sha256": "637777679bf524d6f6fe5f0b8d64bbcdd42dc9e3a7da13c065a60f30400822fa",
+      "path": "gfx/ui/items/old_exchange/cross_stitched_lining_70x70.png",
+      "sha256": "637777679bf524d6f6fe5f0b8d64bbcdd42dc9e3a7da13c065a60f30400822fa"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/guards_cordial_70x70.png",
+      "source_sha256": "13af3ea74ffdb3465ee5e94362647e73bc658cf74a7bca9cf346fabfd8f7192a",
+      "path": "gfx/ui/items/old_exchange/guards_cordial_70x70.png",
+      "sha256": "13af3ea74ffdb3465ee5e94362647e73bc658cf74a7bca9cf346fabfd8f7192a"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/long_breath_70x70.png",
+      "source_sha256": "41ea1a9cf84c6719bc4e365e50f0f888413b7cd1b52d9aa49def085ea67fd190",
+      "path": "gfx/ui/items/old_exchange/long_breath_70x70.png",
+      "sha256": "41ea1a9cf84c6719bc4e365e50f0f888413b7cd1b52d9aa49def085ea67fd190"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/longpoint_spear.png",
+      "source_sha256": "cb2fcebaba60822365faed8a84a71e01864c1c9ff9fe24c58903cf6d43db8a96",
+      "path": "gfx/ui/items/old_exchange/longpoint_spear.png",
+      "sha256": "cb2fcebaba60822365faed8a84a71e01864c1c9ff9fe24c58903cf6d43db8a96"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/longpoint_spear_70x70.png",
+      "source_sha256": "54a55cede4870ee6b0cc6d369f7a4a867f96e97896177420a5c95a902c35a82b",
+      "path": "gfx/ui/items/old_exchange/longpoint_spear_70x70.png",
+      "sha256": "54a55cede4870ee6b0cc6d369f7a4a867f96e97896177420a5c95a902c35a82b"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/mail_gussets_70x70.png",
+      "source_sha256": "f21569012e20b99dd91c9519ed3923ec934ccf185011bc4f1f7b886098ce9e36",
+      "path": "gfx/ui/items/old_exchange/mail_gussets_70x70.png",
+      "sha256": "f21569012e20b99dd91c9519ed3923ec934ccf185011bc4f1f7b886098ce9e36"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/narrowbit_axe.png",
+      "source_sha256": "ef1eedecc47921af91fe70e4f23045847664421978039bab6fe4adc872aa8b40",
+      "path": "gfx/ui/items/old_exchange/narrowbit_axe.png",
+      "sha256": "ef1eedecc47921af91fe70e4f23045847664421978039bab6fe4adc872aa8b40"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/narrowbit_axe_70x70.png",
+      "source_sha256": "9aa74a794c31aeedb1f1cd83fba1466ccee4d5b56cae3621f1a2d2ca73175609",
+      "path": "gfx/ui/items/old_exchange/narrowbit_axe_70x70.png",
+      "sha256": "9aa74a794c31aeedb1f1cd83fba1466ccee4d5b56cae3621f1a2d2ca73175609"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/narrowblade.png",
+      "source_sha256": "b45db8866b27b1784316b497133ddd241373bd0f68e8ba2995b07b1b5b20ff97",
+      "path": "gfx/ui/items/old_exchange/narrowblade.png",
+      "sha256": "b45db8866b27b1784316b497133ddd241373bd0f68e8ba2995b07b1b5b20ff97"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/narrowblade_70x70.png",
+      "source_sha256": "9415a0992fa6f52c8bbe1757aa6b482740736a20ecf868284a90c46563db04c5",
+      "path": "gfx/ui/items/old_exchange/narrowblade_70x70.png",
+      "sha256": "9415a0992fa6f52c8bbe1757aa6b482740736a20ecf868284a90c46563db04c5"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/quick_smoke_pot.png",
+      "source_sha256": "2537fa7c73b7e441d3c80748add9b09eddf3be523c458b13f89af86bf771e12e",
+      "path": "gfx/ui/items/old_exchange/quick_smoke_pot.png",
+      "sha256": "2537fa7c73b7e441d3c80748add9b09eddf3be523c458b13f89af86bf771e12e"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/quick_smoke_pot_70x70.png",
+      "source_sha256": "5f94dd5fded2257c05cb710d511a96849ed760458ac601b0033953d2f0b729fb",
+      "path": "gfx/ui/items/old_exchange/quick_smoke_pot_70x70.png",
+      "sha256": "5f94dd5fded2257c05cb710d511a96849ed760458ac601b0033953d2f0b729fb"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/rivet_hammer.png",
+      "source_sha256": "9a5a7cfd85d6284572997dd3ea10d3cbe07ec1998042c6d3d8d3cc77711e144d",
+      "path": "gfx/ui/items/old_exchange/rivet_hammer.png",
+      "sha256": "9a5a7cfd85d6284572997dd3ea10d3cbe07ec1998042c6d3d8d3cc77711e144d"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/rivet_hammer_70x70.png",
+      "source_sha256": "e6ad9792d9f9c64ceee26353bc52581c3e42ebc1ec779d72ab2d61e9655a5566",
+      "path": "gfx/ui/items/old_exchange/rivet_hammer_70x70.png",
+      "sha256": "e6ad9792d9f9c64ceee26353bc52581c3e42ebc1ec779d72ab2d61e9655a5566"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/runners_padding_70x70.png",
+      "source_sha256": "a8f05641f77a06ea708c7bb67d499c27b892820331d91fb7eb38db43703391b2",
+      "path": "gfx/ui/items/old_exchange/runners_padding_70x70.png",
+      "sha256": "a8f05641f77a06ea708c7bb67d499c27b892820331d91fb7eb38db43703391b2"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/seamknife.png",
+      "source_sha256": "9c99162a0d59916333cf384c16751b871097d723310bee2c6f89f75d7cd5cfec",
+      "path": "gfx/ui/items/old_exchange/seamknife.png",
+      "sha256": "9c99162a0d59916333cf384c16751b871097d723310bee2c6f89f75d7cd5cfec"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/seamknife_70x70.png",
+      "source_sha256": "13822aa7530ce352e0d3489acecb4ae2b19a6994df6719fca754ac6216485add",
+      "path": "gfx/ui/items/old_exchange/seamknife_70x70.png",
+      "sha256": "13822aa7530ce352e0d3489acecb4ae2b19a6994df6719fca754ac6216485add"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/split_link_flail.png",
+      "source_sha256": "da08d1055bac7a878e1592a3631ac2a4fbad0a13ce91d45db6ef054ac241e3a3",
+      "path": "gfx/ui/items/old_exchange/split_link_flail.png",
+      "sha256": "da08d1055bac7a878e1592a3631ac2a4fbad0a13ce91d45db6ef054ac241e3a3"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/split_link_flail_70x70.png",
+      "source_sha256": "c6ba0d2544f82ff8c43e23733cc2267b7e1185a2b162907f3d62f04ced6d24b9",
+      "path": "gfx/ui/items/old_exchange/split_link_flail_70x70.png",
+      "sha256": "c6ba0d2544f82ff8c43e23733cc2267b7e1185a2b162907f3d62f04ced6d24b9"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/stillhand_draught_70x70.png",
+      "source_sha256": "ecf2fc36eae767bb9acb56ebd1ccb50f9e92a2db8c6f3fabd9742c0a72a2cca8",
+      "path": "gfx/ui/items/old_exchange/stillhand_draught_70x70.png",
+      "sha256": "ecf2fc36eae767bb9acb56ebd1ccb50f9e92a2db8c6f3fabd9742c0a72a2cca8"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/travellers_crossbow.png",
+      "source_sha256": "a7b838a44d0c7da4c269aa8b4cf2a1e88da955aec3776c2746ecbd2732fec181",
+      "path": "gfx/ui/items/old_exchange/travellers_crossbow.png",
+      "sha256": "a7b838a44d0c7da4c269aa8b4cf2a1e88da955aec3776c2746ecbd2732fec181"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/travellers_crossbow_70x70.png",
+      "source_sha256": "35fe187b911eca3ec5e635c9dc3bf43c31ddb181266d3e770d1d3fb6e78fc192",
+      "path": "gfx/ui/items/old_exchange/travellers_crossbow_70x70.png",
+      "sha256": "35fe187b911eca3ec5e635c9dc3bf43c31ddb181266d3e770d1d3fb6e78fc192"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/watch_hook.png",
+      "source_sha256": "3881758d2a3b5596d1054e94a3c750d5837df62ccafa9731e646a8c132901bd9",
+      "path": "gfx/ui/items/old_exchange/watch_hook.png",
+      "sha256": "3881758d2a3b5596d1054e94a3c750d5837df62ccafa9731e646a8c132901bd9"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/watch_hook_70x70.png",
+      "source_sha256": "1b8e37815e30c16e8520f4c1444708ede133cd2b336638a29874cc44f3c7722e",
+      "path": "gfx/ui/items/old_exchange/watch_hook_70x70.png",
+      "sha256": "1b8e37815e30c16e8520f4c1444708ede133cd2b336638a29874cc44f3c7722e"
+    },
+    {
+      "source": "mod/gfx/ui/items/old_exchange/waxed_quilting_70x70.png",
+      "source_sha256": "36711ad31de009aeba17fbd6b468b892ca4f0b8d589a57a02b05804198bf48f3",
+      "path": "gfx/ui/items/old_exchange/waxed_quilting_70x70.png",
+      "sha256": "36711ad31de009aeba17fbd6b468b892ca4f0b8d589a57a02b05804198bf48f3"
+    },
+    {
+      "source": "mod/gfx/ui/old_exchange/oe_broker_420.png",
+      "source_sha256": "052f4762af7fb6101c0e7a86f37abe991edf09463ecadbde1c5b19520a4219d5",
+      "path": "gfx/ui/old_exchange/oe_broker_420.png",
+      "sha256": "052f4762af7fb6101c0e7a86f37abe991edf09463ecadbde1c5b19520a4219d5"
+    },
+    {
+      "source": "mod/gfx/ui/old_exchange/oe_tally_64.png",
+      "source_sha256": "e1e97f8336a3b0fa5f9ffb62c7fc454cd2a40dcfaac7c9d7284257079ae6dc92",
+      "path": "gfx/ui/old_exchange/oe_tally_64.png",
+      "sha256": "e1e97f8336a3b0fa5f9ffb62c7fc454cd2a40dcfaac7c9d7284257079ae6dc92"
+    },
+    {
+      "source": "mod/gfx/ui/old_exchange/oe_wayfinder_420.png",
+      "source_sha256": "dc4a14158cb8e74e537f282ece8e4fcd7eb1b489cd286a0bb235edb8cc4e6bbe",
+      "path": "gfx/ui/old_exchange/oe_wayfinder_420.png",
+      "sha256": "dc4a14158cb8e74e537f282ece8e4fcd7eb1b489cd286a0bb235edb8cc4e6bbe"
+    },
+    {
+      "source": "mod/old_exchange/catalogue.nut",
+      "source_sha256": "e72e4e664f75feb1464c3c485764cb82afa0989c54aa82d04fbd6b81b916774e",
+      "path": "old_exchange/catalogue.cnut",
+      "sha256": "78c6251acf9a2f24ecff6b948205ae30597f7d7efe43bdf185a075c6d2b0fa59"
+    },
+    {
+      "source": "mod/old_exchange/codec.nut",
+      "source_sha256": "cd55eadd6163f4adbe03e1b4bb53f48f73cdb2d08ef90d45292abae5b488485a",
+      "path": "old_exchange/codec.cnut",
+      "sha256": "58fce1474033e1ef1f901f789ce5a1796f65eaa738f65c79896930e460fc9aa3"
+    },
+    {
+      "source": "mod/old_exchange/core.nut",
+      "source_sha256": "bf10dc2d6280c58385ee4e908b77f60546b55d244dd6c9be7aa53d83c209e3f4",
+      "path": "old_exchange/core.cnut",
+      "sha256": "e643df5ab66e38bd039ed78926ef1b52e7c9d1cd4f024d698fed00de6329160d"
+    },
+    {
+      "source": "mod/old_exchange/events.nut",
+      "source_sha256": "0994f33e0c43f0167852c01210e95d061f9652f52c440e9ed06a10b84848c37f",
+      "path": "old_exchange/events.cnut",
+      "sha256": "cb5e86cd35908f48cd4a246879c5e3899c727bae501fd36cc90bed00581aff91"
+    },
+    {
+      "source": "mod/old_exchange/hooks.nut",
+      "source_sha256": "c215334d815ce7e1e2a519dc630b5cf226c0ec372d0ab47be93032ccf9193d88",
+      "path": "old_exchange/hooks.cnut",
+      "sha256": "b9537fee08cc476930f90b27df9fba4a223a5c9226a50d8e8b5fa2f2a8303861"
+    },
+    {
+      "source": "mod/old_exchange/io_guard.nut",
+      "source_sha256": "41acc7a045d5e25cb359991504f860b58ae6c6a6d914c3fb5553e8b8c81eb5d2",
+      "path": "old_exchange/io_guard.cnut",
+      "sha256": "48cd2e99e6131370284d2178d21eb79310a63952c682a3d537aee5786e657089"
+    },
+    {
+      "source": "mod/old_exchange/native.nut",
+      "source_sha256": "9764b2e0e07ab54de51e63e64145e0d2dc6370a2e34cbcb2bedacf6183114aa7",
+      "path": "old_exchange/native.cnut",
+      "sha256": "5bf906bd4195c07fb828f2ba2d90b2fa0ff077ac1123d3244f14652c609718f5"
+    },
+    {
+      "source": "mod/old_exchange/patterns.nut",
+      "source_sha256": "c984051b206c598974805d616387daf3ea72e8896873320de70b5934bad098b3",
+      "path": "old_exchange/patterns.cnut",
+      "sha256": "da400807cbb2d98186beb5e2910ae22cb0ed6acced963fbc7b56037a44cd0cc8"
+    },
+    {
+      "source": "mod/old_exchange/refit.nut",
+      "source_sha256": "d189c7fdaedb0ea6f50e35bee51466927cd5cdcaa8a434d02132e7da9af1a9e1",
+      "path": "old_exchange/refit.cnut",
+      "sha256": "193ab1209b98f341194eb10e7449719ff0893fa717869bc1c05e95f0b376dfc3"
+    },
+    {
+      "source": "mod/old_exchange/service.nut",
+      "source_sha256": "8bb42fd47f95d772e0be04a0a86b1cde1d362ab93028bc9ad1f0ca3446e6ca2e",
+      "path": "old_exchange/service.cnut",
+      "sha256": "122c6cd354668818ddb14fdf5cff85da266d22b263c769ad19ab058000472843"
+    },
+    {
+      "source": "mod/old_exchange/stock.nut",
+      "source_sha256": "33e05e57b44eb640014deeefe1ea57b097a15725741433e80700a2b559a27ea4",
+      "path": "old_exchange/stock.cnut",
+      "sha256": "944f25c95dc0d49101d7c0f3af351bad6c593db280a2077e4d1d522ab79f8aea"
+    },
+    {
+      "source": "mod/old_exchange/stock_builtin.nut",
+      "source_sha256": "642153798bc9d5d19121fd4da4194980afc7f68bc612dc0e17b0f4fe473c82ee",
+      "path": "old_exchange/stock_builtin.cnut",
+      "sha256": "215230b59c6deb51dc8f66c74ece21334fb5787fd3c065784139dca6f526116f"
+    },
+    {
+      "source": "mod/old_exchange/stock_market.nut",
+      "source_sha256": "8723e77fcc667f8ef40ca7c6087feabed1a495d5c9af1a3f2d1c7cb81f7f8871",
+      "path": "old_exchange/stock_market.cnut",
+      "sha256": "92c4a3920a2bbefdf55f87783040e3983463aea272038b67fe58b18bd49cf28d"
+    },
+    {
+      "source": "mod/old_exchange/stock_native.nut",
+      "source_sha256": "2c0a01601473818a2c6e406296b24360637409a4bbafb0c9347e0754baf4c801",
+      "path": "old_exchange/stock_native.cnut",
+      "sha256": "405fea990215c52483b1f85e34eaad87619f7193a2e75137cc9c9eb0a5fe6857"
+    },
+    {
+      "source": "mod/old_exchange/store.nut",
+      "source_sha256": "a1c62aaf919c7213a89590cc12d6c8f019873400675613a5aafd23f3372f1838",
+      "path": "old_exchange/store.cnut",
+      "sha256": "1408497642954c8673311b6a1fb5552282d44cc1625c10bd292178eee87cf7f2"
+    },
+    {
+      "source": "mod/old_exchange/ui.nut",
+      "source_sha256": "e531436d1b9b9f7c70e968b9a1f297e6d0b85e3d67f402811f498b91af9a5ad9",
+      "path": "old_exchange/ui.cnut",
+      "sha256": "b9fc7dc0e0afaa48376d1142861d2a825f7e6fb48301c951c73070897c584da9"
+    },
+    {
+      "source": "mod/scripts/!mods_preload/mod_old_exchange.nut",
+      "source_sha256": "5513e331f1e5218793c3ea541fef6b3a0d4f4cc28ea4eec7ae70d63ec96fba8d",
+      "path": "scripts/!mods_preload/mod_old_exchange.cnut",
+      "sha256": "a4400915191ff8ed79fe76a130d2bba0cbc98b24bf5a518fb52a09317538a98d"
+    },
+    {
+      "source": "mod/scripts/entity/world/oe_claims_party.nut",
+      "source_sha256": "908dfdc3396e8b56058818a03b3159068ad921d1a2093719883a4d8092abaa1a",
+      "path": "scripts/entity/world/oe_claims_party.cnut",
+      "sha256": "7100e03d969c898613a04a50f9e76922313c2822aa03e7f2a98d241fa1aae3f8"
+    },
+    {
+      "source": "mod/scripts/events/oe_broker_event.nut",
+      "source_sha256": "3c1bd44ec0415fc7011b2ac06be3ba2e04c8e96b43f28e9bebe93402a1d68587",
+      "path": "scripts/events/oe_broker_event.cnut",
+      "sha256": "17f97bfe876dbe8ad151460a6b74f90b355bc83a9fe888a18f7bbca2a89078c6"
+    },
+    {
+      "source": "mod/scripts/events/oe_sealed_account_event.nut",
+      "source_sha256": "7ce17db5a18492fa174e10e37ee8405d54240bb2f57d7197d31f65c17cd7c55b",
+      "path": "scripts/events/oe_sealed_account_event.cnut",
+      "sha256": "82ae16a10c3a1cfe491886f992c0ab700271e8f6f55060bb87dd1e4c11eb1c00"
+    },
+    {
+      "source": "mod/scripts/items/accessory/oe_bitter_courage.nut",
+      "source_sha256": "03d3bb53e38abf05d3bf61806f9e8031f8076e819212b1dc17f8627664db1d03",
+      "path": "scripts/items/accessory/oe_bitter_courage.cnut",
+      "sha256": "b26961cc29e07dcd2f3fe0305f860adf21f0cf2d4b410f50c4f9faf3ad56e501"
+    },
+    {
+      "source": "mod/scripts/items/accessory/oe_draught.nut",
+      "source_sha256": "ea7234b944cc9736f34a9681336f95b665bb416f893630429edeae4dc98e7076",
+      "path": "scripts/items/accessory/oe_draught.cnut",
+      "sha256": "1c18f5b9299af05d9aa2e4c42cf992c491ceee4ecc85c9a88887e50e84c78f4b"
+    },
+    {
+      "source": "mod/scripts/items/accessory/oe_guards_cordial.nut",
+      "source_sha256": "c7f3f9017ea27027e14aab2ff8fed13bf4d216ae4e51d36385ab1fda30738f9e",
+      "path": "scripts/items/accessory/oe_guards_cordial.cnut",
+      "sha256": "2b13d8350de91f657913562d7c96ea8a349ea5bd32d13c5e2d5cbee4a8bf9efd"
+    },
+    {
+      "source": "mod/scripts/items/accessory/oe_long_breath.nut",
+      "source_sha256": "a3cba45f0b3e762c59a4300a529ebe09648dc588990ed19e328aa2ec798f53c0",
+      "path": "scripts/items/accessory/oe_long_breath.cnut",
+      "sha256": "b19518b016735e74afb4e3777a885868e5a71f51f356f857e413f439d51493a7"
+    },
+    {
+      "source": "mod/scripts/items/accessory/oe_stillhand_draught.nut",
+      "source_sha256": "eaee3ee921b1abc44a6b0840d35d161a64a666e12eb400c6103b3c5e5e5f7957",
+      "path": "scripts/items/accessory/oe_stillhand_draught.cnut",
+      "sha256": "22ed78734b51fab6308086ecac8c39fc1bda6e0adc3ae80804c7fad79769b9f5"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_balanced_strapping.nut",
+      "source_sha256": "846c889565ea878fcf76afd186f912be7da81c2447c8575e169074756318003e",
+      "path": "scripts/items/armor_upgrades/oe_balanced_strapping.cnut",
+      "sha256": "b76c5e01087e20776088b184fb1659deb1002bf9fbd088fc209a31b17c00bf19"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_butted_plates.nut",
+      "source_sha256": "072487ab81a8a46465533632114785afaa49d49658db85d1cfc4255219079e9d",
+      "path": "scripts/items/armor_upgrades/oe_butted_plates.cnut",
+      "sha256": "327f68df26f6fe7e2474c615df65ecc37081f82b526971dab9d6b6ba1a87ccfe"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_cross_stitched_lining.nut",
+      "source_sha256": "c65bdab6e6092fb92e328efc956554fe5eee2a29d3a985e6988ff972700abf58",
+      "path": "scripts/items/armor_upgrades/oe_cross_stitched_lining.cnut",
+      "sha256": "a38a4f31cf2ca609a59fd3ea504d4c914f7c2471e38a4e232d4d7b70f9dc3b06"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_mail_gussets.nut",
+      "source_sha256": "f2cbc16a96e2374ff695aed1b2f0acec2de231e8747134724935074423c43bbb",
+      "path": "scripts/items/armor_upgrades/oe_mail_gussets.cnut",
+      "sha256": "eb4c1813a601187e0a337ebfad1caf80a91a070b0361f97c7edaccc2f66219a4"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_runners_padding.nut",
+      "source_sha256": "88bf23c060886f6d62fe578f3b05d8a5275d22dc5dfc63154a0d5d5405eadca3",
+      "path": "scripts/items/armor_upgrades/oe_runners_padding.cnut",
+      "sha256": "54337d105b75ca14a0e05598be9a2e244de50698ac076f6c8350245bf82b06c5"
+    },
+    {
+      "source": "mod/scripts/items/armor_upgrades/oe_waxed_quilting.nut",
+      "source_sha256": "8f7f384111eb27f8397678316c859488ab3725fe9da0511d25459ce6bdaa2e8d",
+      "path": "scripts/items/armor_upgrades/oe_waxed_quilting.cnut",
+      "sha256": "4387f974e7a8f4d11ea3b1306350be10eefed461d8debc978a69d74082145306"
+    },
+    {
+      "source": "mod/scripts/items/tools/oe_close_cast_net.nut",
+      "source_sha256": "0fbc6e43690c30d655322c759695bee9a856834b28949683854f903161b1316a",
+      "path": "scripts/items/tools/oe_close_cast_net.cnut",
+      "sha256": "fccbdf7cb617d2a1e17f3f380e756c672112b51cb957544778c5ec09194629f0"
+    },
+    {
+      "source": "mod/scripts/items/tools/oe_quick_smoke_pot.nut",
+      "source_sha256": "23dd5780836411e17533873f5902549ee0812a505f53516ed9e9126615a584e9",
+      "path": "scripts/items/tools/oe_quick_smoke_pot.cnut",
+      "sha256": "23238ecc442126fef0633ab0c73cf82c40d6460e82eac0926fb0fb6ae97635be"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_blackwood_bow.nut",
+      "source_sha256": "0d27f3108053584b7779c9738ee4fcb97b635af2294ee96adb14ed2adb8dfe48",
+      "path": "scripts/items/weapons/oe_blackwood_bow.cnut",
+      "sha256": "5cf5d2817cd330fae60a8086b0efd91445d67ea3b637cfa837563f8debcbd912"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_broadhead_javelins.nut",
+      "source_sha256": "51f9fb13684f5a952a2c442ffe041893728847a651a55e54861808c135d5f522",
+      "path": "scripts/items/weapons/oe_broadhead_javelins.cnut",
+      "sha256": "beb47252915d8f7fc333e4ff9f48633f630839067394d72fa51648e6e331ace2"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_cartmans_hanger.nut",
+      "source_sha256": "341f0a71c3b22c28c885f40d3fb6b546a206c386f3991b6f8ae5d9748adde1c3",
+      "path": "scripts/items/weapons/oe_cartmans_hanger.cnut",
+      "sha256": "5ddb1ed2171a0cc11dce85b1d1923d3f5ff427a61e0e6aef84fa48f9c132ad86"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_counterweight_mace.nut",
+      "source_sha256": "ef89da9d41b197fe036213efa76228d365259f82d70ca0d4452522c2e6e6ee6b",
+      "path": "scripts/items/weapons/oe_counterweight_mace.cnut",
+      "sha256": "79cea3d7796292165ab1382b49db67baae03ae4e5e9a18c2ea6dbd5237ba86ab"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_longpoint_spear.nut",
+      "source_sha256": "d8b384e9f6774d6dcc5f500c320a7ebb580438ece69c3981a651fc0bb07325da",
+      "path": "scripts/items/weapons/oe_longpoint_spear.cnut",
+      "sha256": "3afbe4d281c2fcbc018d2c4cea29da42fd875538cff5909d858a0990718e24ab"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_narrowbit_axe.nut",
+      "source_sha256": "05dc01dd18a4125af5b442dd75508d11a6766ea73912051e6cff88a8e43833f7",
+      "path": "scripts/items/weapons/oe_narrowbit_axe.cnut",
+      "sha256": "85c4b8d40815d397b81d216579eadbc668839dd841009508ca5030fef454dd36"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_narrowblade.nut",
+      "source_sha256": "c6bf6637ce65be088c62e1c887bbddda6c1224aaccf0c1624eec4932f2bf74e9",
+      "path": "scripts/items/weapons/oe_narrowblade.cnut",
+      "sha256": "bd5c764c8797249bb12807ecac28dcbc9d7f9a06cdcb679372fff114bc0f1bc6"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_rivet_hammer.nut",
+      "source_sha256": "670ab2bccb85c6e2362cdb6763b582091de43cd6a99805c0861a599bdbc67d4e",
+      "path": "scripts/items/weapons/oe_rivet_hammer.cnut",
+      "sha256": "e211e379abe15f9f076ee72af66639b5857ca0cf351749a01fc80570ebd06ee0"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_seamknife.nut",
+      "source_sha256": "1a2015eea1e89ca44427d757ec109d923e4f82d507cd44e09c2ece6f2ff3a983",
+      "path": "scripts/items/weapons/oe_seamknife.cnut",
+      "sha256": "78a5a7b828038518c9257f6365874d9323523b47cb54ff63e9b5e7b294215cfa"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_split_link_flail.nut",
+      "source_sha256": "43cedd324f966f6d16f0d790f5205dfb2d9a4125190f1da6ceefa96d00a1e201",
+      "path": "scripts/items/weapons/oe_split_link_flail.cnut",
+      "sha256": "d0ce7e7312c33221b982a54671914a106fd68add04a376613b24b54cd5498a56"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_travellers_crossbow.nut",
+      "source_sha256": "d2bc160db439aab9d83e3243727cce99882c9f7e4bb19cc7f8c0e435cb47b9c3",
+      "path": "scripts/items/weapons/oe_travellers_crossbow.cnut",
+      "sha256": "13fce32ecfbdca8deabec39e6e59c5826b85f4544e095596deefc14e5d71fdfd"
+    },
+    {
+      "source": "mod/scripts/items/weapons/oe_watch_hook.nut",
+      "source_sha256": "fe02eb2d06bf115df64f08953c68067ee5c95db8ce84bc5b5829852bc13f0f00",
+      "path": "scripts/items/weapons/oe_watch_hook.cnut",
+      "sha256": "0d2cc0caab53175d08cf8820b8c591b60f856c6acff97d3d33386492366370c4"
+    },
+    {
+      "source": "mod/scripts/skills/effects/oe_exchange_draught_effect.nut",
+      "source_sha256": "73b873ed1d04c7a545124da19931c3ccad2c50fbc34ed71499c5b0091dcbebe5",
+      "path": "scripts/skills/effects/oe_exchange_draught_effect.cnut",
+      "sha256": "bd7712635fe56ab9baa5855dd11d167050652a7c31d46ef8a547b34ded930969"
+    },
+    {
+      "source": "mod/scripts/ui/screens/oe_exchange_screen.nut",
+      "source_sha256": "f1e5ff71a60f808f8a65c06cd0c64e1ae4e0f7dce589da72cb7bb19cc38e27e8",
+      "path": "scripts/ui/screens/oe_exchange_screen.cnut",
+      "sha256": "55c52ef135bea64b102a316696711fcc25bc86b0d2114d6071b893e56e278b29"
+    },
+    {
+      "source": "mod/ui/mods/old_exchange/old_exchange.css",
+      "source_sha256": "768cb8d9cf0371d289761b0c1d6c52cc9d39b067dd8d4e307500a93984f00fd5",
+      "path": "ui/mods/old_exchange/old_exchange.css",
+      "sha256": "768cb8d9cf0371d289761b0c1d6c52cc9d39b067dd8d4e307500a93984f00fd5"
+    },
+    {
+      "source": "mod/ui/mods/old_exchange/old_exchange.js",
+      "source_sha256": "f11bc4ce020b48b6e420b7f9df46a4c93093993eca66341c35028c03e5bcd605",
+      "path": "ui/mods/old_exchange/old_exchange.js",
+      "sha256": "f11bc4ce020b48b6e420b7f9df46a4c93093993eca66341c35028c03e5bcd605"
+    }
+  ],
+  "verified_dependencies": [
+    "gfx/ui/events/oe_broker.png",
+    "gfx/ui/events/oe_wayfinder.png",
+    "gfx/ui/old_exchange/oe_broker_420.png",
+    "gfx/ui/old_exchange/oe_tally_64.png",
+    "gfx/ui/old_exchange/oe_wayfinder_420.png",
+    "gfx/ui/skin/button_01_default.png",
+    "gfx/ui/skin/button_01_hovered.png",
+    "gfx/ui/skin/button_01_inactive.png",
+    "gfx/ui/skin/button_01_pressed.png",
+    "gfx/ui/skin/button_02_default.png",
+    "gfx/ui/skin/button_02_hovered.png",
+    "gfx/ui/skin/button_02_inactive.png.png",
+    "gfx/ui/skin/popup_background_600x300.png",
+    "scripts/items/accessory/antidote_item.cnut",
+    "scripts/items/accessory/bandage_item.cnut",
+    "scripts/items/accessory/cat_potion_item.cnut",
+    "scripts/items/accessory/iron_will_potion_item.cnut",
+    "scripts/items/accessory/lionheart_potion_item.cnut",
+    "scripts/items/accessory/night_vision_elixir_item.cnut",
+    "scripts/items/accessory/oe_bitter_courage.cnut",
+    "scripts/items/accessory/oe_draught.cnut",
+    "scripts/items/accessory/oe_guards_cordial.cnut",
+    "scripts/items/accessory/oe_long_breath.cnut",
+    "scripts/items/accessory/oe_stillhand_draught.cnut",
+    "scripts/items/accessory/recovery_potion_item.cnut",
+    "scripts/items/armor/basic_mail_shirt.cnut",
+    "scripts/items/armor/coat_of_plates.cnut",
+    "scripts/items/armor/coat_of_scales.cnut",
+    "scripts/items/armor/mail_hauberk.cnut",
+    "scripts/items/armor/mail_shirt.cnut",
+    "scripts/items/armor/named/black_leather_armor.cnut",
+    "scripts/items/armor/named/blue_studded_mail_armor.cnut",
+    "scripts/items/armor/named/brown_coat_of_plates_armor.cnut",
+    "scripts/items/armor/named/golden_scale_armor.cnut",
+    "scripts/items/armor/named/green_coat_of_plates_armor.cnut",
+    "scripts/items/armor/named/heraldic_mail_armor.cnut",
+    "scripts/items/armor/reinforced_mail_hauberk.cnut",
+    "scripts/items/armor_upgrades/additional_padding_upgrade.cnut",
+    "scripts/items/armor_upgrades/armor_upgrade.cnut",
+    "scripts/items/armor_upgrades/bone_platings_upgrade.cnut",
+    "scripts/items/armor_upgrades/joint_cover_upgrade.cnut",
+    "scripts/items/armor_upgrades/leather_neckguard_upgrade.cnut",
+    "scripts/items/armor_upgrades/mail_patch_upgrade.cnut",
+    "scripts/items/armor_upgrades/metal_plating_upgrade.cnut",
+    "scripts/items/armor_upgrades/oe_balanced_strapping.cnut",
+    "scripts/items/armor_upgrades/oe_butted_plates.cnut",
+    "scripts/items/armor_upgrades/oe_cross_stitched_lining.cnut",
+    "scripts/items/armor_upgrades/oe_mail_gussets.cnut",
+    "scripts/items/armor_upgrades/oe_runners_padding.cnut",
+    "scripts/items/armor_upgrades/oe_waxed_quilting.cnut",
+    "scripts/items/item.cnut",
+    "scripts/items/shields/heater_shield.cnut",
+    "scripts/items/shields/kite_shield.cnut",
+    "scripts/items/shields/named/named_full_metal_heater_shield.cnut",
+    "scripts/items/tools/oe_close_cast_net.cnut",
+    "scripts/items/tools/oe_quick_smoke_pot.cnut",
+    "scripts/items/tools/reinforced_throwing_net.cnut",
+    "scripts/items/tools/smoke_bomb_item.cnut",
+    "scripts/items/tools/throwing_net.cnut",
+    "scripts/items/weapons/arming_sword.cnut",
+    "scripts/items/weapons/billhook.cnut",
+    "scripts/items/weapons/crossbow.cnut",
+    "scripts/items/weapons/falchion.cnut",
+    "scripts/items/weapons/fighting_axe.cnut",
+    "scripts/items/weapons/fighting_spear.cnut",
+    "scripts/items/weapons/flail.cnut",
+    "scripts/items/weapons/hunting_bow.cnut",
+    "scripts/items/weapons/javelin.cnut",
+    "scripts/items/weapons/light_crossbow.cnut",
+    "scripts/items/weapons/named/named_spear.cnut",
+    "scripts/items/weapons/named/named_sword.cnut",
+    "scripts/items/weapons/oe_blackwood_bow.cnut",
+    "scripts/items/weapons/oe_broadhead_javelins.cnut",
+    "scripts/items/weapons/oe_cartmans_hanger.cnut",
+    "scripts/items/weapons/oe_counterweight_mace.cnut",
+    "scripts/items/weapons/oe_longpoint_spear.cnut",
+    "scripts/items/weapons/oe_narrowbit_axe.cnut",
+    "scripts/items/weapons/oe_narrowblade.cnut",
+    "scripts/items/weapons/oe_rivet_hammer.cnut",
+    "scripts/items/weapons/oe_seamknife.cnut",
+    "scripts/items/weapons/oe_split_link_flail.cnut",
+    "scripts/items/weapons/oe_travellers_crossbow.cnut",
+    "scripts/items/weapons/oe_watch_hook.cnut",
+    "scripts/items/weapons/pike.cnut",
+    "scripts/items/weapons/rondel_dagger.cnut",
+    "scripts/items/weapons/warhammer.cnut",
+    "scripts/items/weapons/winged_mace.cnut",
+    "ui/icons/action_points.png",
+    "ui/icons/armor_body.png",
+    "ui/icons/oe_tally.png",
+    "ui/icons/scroll_01.png",
+    "ui/icons/special.png",
+    "ui/items/armor/icon_body_armor_122.png",
+    "ui/items/armor/icon_body_armor_123.png",
+    "ui/items/armor/icon_body_armor_124.png",
+    "ui/items/armor/icon_body_armor_125.png",
+    "ui/items/armor/icon_body_armor_126.png",
+    "ui/items/armor/icon_body_armor_26.png",
+    "ui/items/armor/icon_body_armor_27.png",
+    "ui/items/armor/icon_body_armor_28.png",
+    "ui/items/armor/icon_body_armor_29.png",
+    "ui/items/armor/icon_body_armor_30.png",
+    "ui/items/armor/icon_body_armor_31.png",
+    "ui/items/armor/icon_body_armor_32.png",
+    "ui/items/armor/icon_body_armor_35.png",
+    "ui/items/armor/icon_body_armor_36.png",
+    "ui/items/armor/icon_body_armor_37.png",
+    "ui/items/armor/icon_body_armor_38.png",
+    "ui/items/armor/icon_body_armor_40.png",
+    "ui/items/armor/icon_body_armor_42.png",
+    "ui/items/armor/icon_body_armor_43.png",
+    "ui/items/armor/icon_body_armor_44.png",
+    "ui/items/armor/icon_body_armor_45.png",
+    "ui/items/armor/icon_body_armor_46.png",
+    "ui/items/armor_upgrades/icon_upgrade_03.png",
+    "ui/items/armor_upgrades/icon_upgrade_06.png",
+    "ui/items/armor_upgrades/icon_upgrade_09.png",
+    "ui/items/armor_upgrades/icon_upgrade_10.png",
+    "ui/items/armor_upgrades/icon_upgrade_12.png",
+    "ui/items/armor_upgrades/icon_upgrade_13.png",
+    "ui/items/armor_upgrades/upgrade_03.png",
+    "ui/items/armor_upgrades/upgrade_06.png",
+    "ui/items/armor_upgrades/upgrade_09.png",
+    "ui/items/armor_upgrades/upgrade_10.png",
+    "ui/items/armor_upgrades/upgrade_12.png",
+    "ui/items/armor_upgrades/upgrade_13.png",
+    "ui/items/shields/icon_heater_shield_01.png",
+    "ui/items/shields/icon_heater_shield_02.png",
+    "ui/items/shields/icon_heater_shield_03.png",
+    "ui/items/shields/icon_heater_shield_04.png",
+    "ui/items/shields/icon_heater_shield_05.png",
+    "ui/items/shields/icon_heater_shield_06.png",
+    "ui/items/shields/icon_heater_shield_07.png",
+    "ui/items/shields/icon_heater_shield_08.png",
+    "ui/items/shields/icon_heater_shield_09.png",
+    "ui/items/shields/icon_heater_shield_10.png",
+    "ui/items/shields/icon_heater_shield_11.png",
+    "ui/items/shields/icon_kite_shield_00.png",
+    "ui/items/shields/icon_kite_shield_01.png",
+    "ui/items/shields/icon_kite_shield_02.png",
+    "ui/items/shields/icon_kite_shield_03.png",
+    "ui/items/shields/icon_kite_shield_04.png",
+    "ui/items/shields/icon_kite_shield_05.png",
+    "ui/items/shields/icon_kite_shield_06.png",
+    "ui/items/shields/icon_kite_shield_07.png",
+    "ui/items/shields/icon_kite_shield_08.png",
+    "ui/items/shields/icon_kite_shield_09.png",
+    "ui/items/tools/throwing_net_70x70.png",
+    "ui/items/weapons/melee/pike_01_70x70.png",
+    "ui/items/weapons/melee/spear_03_70x70.png",
+    "ui/items/weapons/melee/sword_02_70x70.png",
+    "ui/items/weapons/ranged/crossbow_02_70x70.png",
+    "ui/tooltips/warning.png"
+  ],
+  "game_launched": false,
+  "installed": false,
+  "native_gameplay_tested": false
+}

@@ -1,0 +1,28 @@
+{
+  "master": "assets-source/0.9/bonded-case-master.png",
+  "master_sha256": "7975d96d7612b174c33866268204b6f0e85af80017dfcc4b2340da471c20b0d7",
+  "source_alpha_bounds": [
+    265,
+    146,
+    1298,
+    906
+  ],
+  "exports": [
+    {
+      "path": "mod/gfx/ui/items/old_exchange/bonded_case_70x70.png",
+      "size": [
+        70,
+        70
+      ],
+      "sha256": "3426cd525a3cd9e8b80556b5e81246654938bd864f161ab545ac1ebcd2b6e4fd"
+    },
+    {
+      "path": "mod/gfx/ui/items/old_exchange/bonded_case.png",
+      "size": [
+        140,
+        140
+      ],
+      "sha256": "49da0e0858840c9960c8b4717f6ba98b540dcf35638b3aaf4e5a3e3c295eb5f9"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "date": "2026-10-21",
+  "scope": "0.5.1: human-rejected 0.5.0 tactical scale and javelin composition; rebuilt normal-scale exports. Native acceptance recorded separately.",
+  "method": "Built-in image_gen edits; originals and rejected sibling retained. Deterministic production exports only, no manual repaint.",
+  "native_acceptance": false,
+  "human_approval": true,
+  "assets": [
+    {
+      "id": "narrowblade",
+      "disposition": "retained",
+      "selected_master": "masters/narrowblade.png",
+      "review": "Continuous straight blade/full er, guard, grip and pommel."
+    },
+    {
+      "id": "cartmans_hanger",
+      "disposition": "retained",
+      "selected_master": "masters/cartmans_hanger.png",
+      "review": "Consistent curved single-edged blade, guard joins pommel."
+    },
+    {
+      "id": "longpoint_spear",
+      "disposition": "retained",
+      "selected_master": "masters/longpoint_spear-v2.png",
+      "review": "Straight shaft and coaxial socket; previously widened spearhead retained."
+    },
+    {
+      "id": "watch_hook",
+      "disposition": "retained",
+      "selected_master": "masters/watch_hook.png",
+      "review": "Continuous haft, mounted hook and crosspiece."
+    },
+    {
+      "id": "narrowbit_axe",
+      "disposition": "retained",
+      "selected_master": "masters/narrowbit_axe.png",
+      "review": "Eye surrounds haft; single continuous cutting edge."
+    },
+    {
+      "id": "rivet_hammer",
+      "disposition": "retained",
+      "selected_master": "masters/rivet_hammer.png",
+      "review": "Joined striking face, eye and short beak; straight haft."
+    },
+    {
+      "id": "counterweight_mace",
+      "disposition": "retained",
+      "selected_master": "masters/counterweight_mace.png",
+      "review": "Coherent flanged head, shaft and counterweight."
+    },
+    {
+      "id": "split_link_flail",
+      "disposition": "retained",
+      "selected_master": "masters/split_link_flail.png",
+      "review": "Connected chain with distinct alternating links and supported head."
+    },
+    {
+      "id": "seamknife",
+      "disposition": "retained",
+      "selected_master": "masters/seamknife.png",
+      "review": "Straight stiff blade and centred guard/grip."
+    },
+    {
+      "id": "travellers_crossbow",
+      "disposition": "corrected",
+      "selected_master": "masters/travellers_crossbow-v2.png",
+      "review": "Inventory source retained; stronger outlined stock and prod for the tactical export. Plan view still avoids the impossible old side handle.",
+      "tactical_master": "masters/travellers_crossbow-tactical-v3.png"
+    },
+    {
+      "id": "blackwood_bow",
+      "disposition": "corrected",
+      "selected_master": "masters/blackwood_bow-v2.png",
+      "review": "Original bow master retained; tactical orientation now follows the parent diagonal and its limb breadth is increased. A separate arrow variant was rejected for an incorrectly seated arrow."
+    },
+    {
+      "id": "broadhead_javelins",
+      "disposition": "corrected",
+      "selected_master": "masters/broadhead_javelins-v6.png",
+      "review": "Compact bundle: four overlapping iron heads, touching layered shafts and small tight binding. Replaces the flat evenly spaced rack. Two five-head attempts rejected and retained."
+    },
+    {
+      "id": "mail_gussets",
+      "disposition": "retained",
+      "selected_master": "masters/mail_gussets.png",
+      "review": "Bound edges and linked-ring pattern readable at inventory scale."
+    },
+    {
+      "id": "waxed_quilting",
+      "disposition": "retained",
+      "selected_master": "masters/waxed_quilting.png",
+      "review": "Consistent folded volume and stitched quilting."
+    },
+    {
+      "id": "balanced_strapping",
+      "disposition": "retained",
+      "selected_master": "masters/balanced_strapping.png",
+      "review": "Two continuous straps, paired buckles and retaining loops."
+    },
+    {
+      "id": "cross_stitched_lining",
+      "disposition": "retained",
+      "selected_master": "masters/cross_stitched_lining.png",
+      "review": "Continuous folded lining, seam and stitched rim."
+    },
+    {
+      "id": "runners_padding",
+      "disposition": "retained",
+      "selected_master": "masters/runners_padding.png",
+      "review": "Paired padded panels and coherent tied cord."
+    },
+    {
+      "id": "butted_plates",
+      "disposition": "retained",
+      "selected_master": "masters/butted_plates.png",
+      "review": "Six distinct riveted plates on continuous backing."
+    },
+    {
+      "id": "close_cast_net",
+      "disposition": "retained",
+      "selected_master": "masters/close_cast_net.png",
+      "review": "Connected mesh, gathered cords and attached weights."
+    },
+    {
+      "id": "quick_smoke_pot",
+      "disposition": "retained",
+      "selected_master": "masters/quick_smoke_pot.png",
+      "review": "Closed clay vessel, seated cork, continuous carrying cord."
+    },
+    {
+      "id": "stillhand_draught",
+      "disposition": "retained",
+      "selected_master": "masters/stillhand_draught.png",
+      "review": "Seated cork, glass vessel, level liquid and tied wrap."
+    },
+    {
+      "id": "bitter_courage",
+      "disposition": "retained",
+      "selected_master": "masters/bitter_courage.png",
+      "review": "Continuous bottle, seated cork, level liquid and tied cloth."
+    },
+    {
+      "id": "long_breath",
+      "disposition": "retained",
+      "selected_master": "masters/long_breath.png",
+      "review": "Continuous bottle, seated cork and coherent cord; cloudy liquid intentionally retained."
+    },
+    {
+      "id": "guards_cordial",
+      "disposition": "corrected",
+      "selected_master": "masters/guards_cordial-v2.png",
+      "review": "Level liquid meniscus, upright symmetrical flask and horizontal base; removed conflicting slanted liquid bands."
+    }
+  ],
+  "human_approval_scope": "Corrected live weapon comparison, 21 October 2026; exact 0.5.1 release requested. Other configuration/balance limits are unchanged."
+}

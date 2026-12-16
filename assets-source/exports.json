@@ -1,0 +1,56 @@
+[
+  {
+    "path": "mod/gfx/ui/events/oe_broker.png",
+    "size": [
+      210,
+      210
+    ],
+    "sha256": "270fd96fd77e6efb5f3a80ff1bd972bbec828cc49bd3264db4b31388ceba6e85",
+    "master": "broker-master.png"
+  },
+  {
+    "path": "mod/gfx/ui/old_exchange/oe_broker_420.png",
+    "size": [
+      420,
+      420
+    ],
+    "sha256": "052f4762af7fb6101c0e7a86f37abe991edf09463ecadbde1c5b19520a4219d5",
+    "master": "broker-master.png"
+  },
+  {
+    "path": "mod/gfx/ui/events/oe_wayfinder.png",
+    "size": [
+      210,
+      210
+    ],
+    "sha256": "3c7c77bc2ac7cd3ffbbd5c17c86e72c92a905977ebac9cbe875a12ae43c8525e",
+    "master": "wayfinder-master.png"
+  },
+  {
+    "path": "mod/gfx/ui/old_exchange/oe_wayfinder_420.png",
+    "size": [
+      420,
+      420
+    ],
+    "sha256": "dc4a14158cb8e74e537f282ece8e4fcd7eb1b489cd286a0bb235edb8cc4e6bbe",
+    "master": "wayfinder-master.png"
+  },
+  {
+    "path": "mod/gfx/ui/icons/oe_tally.png",
+    "size": [
+      28,
+      28
+    ],
+    "sha256": "2ab040b0a938b94a104e69af0b26d3f49d05ae29f46fd82915f21f5e7b644a2a",
+    "master": "tally-master.png"
+  },
+  {
+    "path": "mod/gfx/ui/old_exchange/oe_tally_64.png",
+    "size": [
+      64,
+      64
+    ],
+    "sha256": "e1e97f8336a3b0fa5f9ffb62c7fc454cd2a40dcfaac7c9d7284257079ae6dc92",
+    "master": "tally-master.png"
+  }
+]

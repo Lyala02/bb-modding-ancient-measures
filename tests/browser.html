@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Old Exchange browser acceptance</title>
+<style>html{font-size:10px}body{margin:0;background:#423d31}button{font-size:inherit}table{color:#000}.root-screen{position:absolute;inset:0}.test-world{color:#ddd2b9;font:20px Georgia;padding:40px}#test-error{position:fixed;top:0;left:0;color:red;z-index:9999}</style>
+<link rel="stylesheet" href="/ui/fonts.css">
+<link rel="stylesheet" href="/ui/controls/list.css">
+<link rel="stylesheet" href="/ui/extern/jquery-aciScrollBar/css/aciScrollBar.desk.css">
+<link rel="stylesheet" href="/mod/ui/mods/old_exchange/old_exchange.css">
+<script src="/jquery.js"></script><script src="/ui/extern/jquery-aciScrollBar/js/jquery.mousewheel.js"></script><script src="/ui/extern/jquery-aciScrollBar/js/jquery.aciScrollBar.js"></script><script src="/ui/controls/list.js"></script><script src="/framework/ui/mods/msu/backend_connection.js"></script><script src="/framework/ui/mods/msu/ui_screen.js"></script>
+</head><body><div class="root-screen"><div class="test-world">The world is paused while the broker is open.</div></div><pre id="test-error"></pre>
+<script>
+var Screens = {}, lastResponse = null, rpcCount = 0;
+function registerScreen(id, screen) { Screens[id] = screen; }
+function rpc(command, data) {
+    rpcCount++;
+    return fetch('/rpc', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({command:command, data:data || {}})})
+        .then(function(response){if(!response.ok)throw new Error('RPC '+response.status);return response.json();})
+        .then(function(result){lastResponse=result;return result;});
+}
+var SQ = { call:function(handle, method, data) {
+    var screen=Screens.OldExchangeScreen;
+    if(method==='onScreenShown'||method==='onScreenHidden'||method==='onScreenAnimating')return;
+    if(method==='onClosePressed'){screen.hide();return;}
+    var command=method==='onPurchase'?'purchase':method==='onAcceptJob'?'job':method==='onAbandonJob'?'abandon':method==='onAcknowledgeThread'?'acknowledge':'view';
+    rpc(command,data).then(function(result){
+        if(method==='onOpenPressed')screen.show(result.View);else screen.refresh(result.View);
+    }).catch(function(error){document.getElementById('test-error').textContent=error.stack;});
+}};
+</script><script src="/mod/ui/mods/old_exchange/old_exchange.js"></script>
+<script>
+var screen=Screens.OldExchangeScreen;screen.onConnection(1,$('.root-screen'));
+rpc('reset').then(function(r){screen.refresh(r.View);screen.show(r.View);window.ready=true;});
+</script></body></html>

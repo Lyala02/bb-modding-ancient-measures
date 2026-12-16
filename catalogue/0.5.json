@@ -1,0 +1,376 @@
+{
+  "version": "0.6.0",
+  "patterns": [
+    {
+      "suffix": "narrowblade",
+      "name": "Factor's Narrowblade",
+      "category": "weapon",
+      "base": "scripts/items/weapons/arming_sword",
+      "script": "scripts/items/weapons/oe_narrowblade",
+      "id": "weapon.oe_narrowblade",
+      "price": 3,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 40,
+        "DirectDamageMult": 0.25,
+        "StaminaModifier": -5
+      }
+    },
+    {
+      "suffix": "cartmans_hanger",
+      "name": "Cartman's Hanger",
+      "category": "weapon",
+      "base": "scripts/items/weapons/falchion",
+      "script": "scripts/items/weapons/oe_cartmans_hanger",
+      "id": "weapon.oe_cartmans_hanger",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 40,
+        "ArmorDamageMult": 0.9,
+        "DirectDamageMult": 0.15
+      }
+    },
+    {
+      "suffix": "longpoint_spear",
+      "name": "Longpoint Spear",
+      "category": "weapon",
+      "base": "scripts/items/weapons/fighting_spear",
+      "script": "scripts/items/weapons/oe_longpoint_spear",
+      "id": "weapon.oe_longpoint_spear",
+      "price": 3,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 35
+      }
+    },
+    {
+      "suffix": "watch_hook",
+      "name": "Watchman's Hook",
+      "category": "weapon",
+      "base": "scripts/items/weapons/billhook",
+      "script": "scripts/items/weapons/oe_watch_hook",
+      "id": "weapon.oe_watch_hook",
+      "price": 4,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 55,
+        "RegularDamageMax": 75,
+        "StaminaModifier": -12
+      }
+    },
+    {
+      "suffix": "narrowbit_axe",
+      "name": "Narrowbit Axe",
+      "category": "weapon",
+      "base": "scripts/items/weapons/fighting_axe",
+      "script": "scripts/items/weapons/oe_narrowbit_axe",
+      "id": "weapon.oe_narrowbit_axe",
+      "price": 4,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 50,
+        "DirectDamageMult": 0.35,
+        "ArmorDamageMult": 1.15
+      }
+    },
+    {
+      "suffix": "rivet_hammer",
+      "name": "Rivet Hammer",
+      "category": "weapon",
+      "base": "scripts/items/weapons/warhammer",
+      "script": "scripts/items/weapons/oe_rivet_hammer",
+      "id": "weapon.oe_rivet_hammer",
+      "price": 4,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 25,
+        "RegularDamageMax": 35,
+        "ArmorDamageMult": 3.0,
+        "DirectDamageMult": 0.4
+      }
+    },
+    {
+      "suffix": "counterweight_mace",
+      "name": "Counterweight Mace",
+      "category": "weapon",
+      "base": "scripts/items/weapons/winged_mace",
+      "script": "scripts/items/weapons/oe_counterweight_mace",
+      "id": "weapon.oe_counterweight_mace",
+      "price": 4,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 50,
+        "StaminaModifier": -8
+      }
+    },
+    {
+      "suffix": "split_link_flail",
+      "name": "Split-Link Flail",
+      "category": "weapon",
+      "base": "scripts/items/weapons/flail",
+      "script": "scripts/items/weapons/oe_split_link_flail",
+      "id": "weapon.oe_split_link_flail",
+      "price": 3,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 45,
+        "ChanceToHitHead": 15,
+        "StaminaModifier": -8
+      }
+    },
+    {
+      "suffix": "seamknife",
+      "name": "Seamknife",
+      "category": "weapon",
+      "base": "scripts/items/weapons/rondel_dagger",
+      "script": "scripts/items/weapons/oe_seamknife",
+      "id": "weapon.oe_seamknife",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 15,
+        "RegularDamageMax": 35
+      }
+    },
+    {
+      "suffix": "travellers_crossbow",
+      "name": "Traveller's Crossbow",
+      "category": "weapon",
+      "base": "scripts/items/weapons/crossbow",
+      "script": "scripts/items/weapons/oe_travellers_crossbow",
+      "id": "weapon.oe_travellers_crossbow",
+      "price": 3,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 55,
+        "StaminaModifier": -5
+      }
+    },
+    {
+      "suffix": "blackwood_bow",
+      "name": "Blackwood Bow",
+      "category": "weapon",
+      "base": "scripts/items/weapons/hunting_bow",
+      "script": "scripts/items/weapons/oe_blackwood_bow",
+      "id": "weapon.oe_blackwood_bow",
+      "price": 3,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 55
+      }
+    },
+    {
+      "suffix": "broadhead_javelins",
+      "name": "Broadhead Javelins",
+      "category": "weapon",
+      "base": "scripts/items/weapons/javelin",
+      "script": "scripts/items/weapons/oe_broadhead_javelins",
+      "id": "weapon.oe_broadhead_javelins",
+      "price": 3,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 40,
+        "ArmorDamageMult": 0.9,
+        "DirectDamageMult": 0.35,
+        "Ammo": 4,
+        "AmmoMax": 4
+      }
+    },
+    {
+      "suffix": "mail_gussets",
+      "name": "Mail Gussets",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/mail_patch_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_mail_gussets",
+      "id": "armor_upgrade.oe_mail_gussets",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 20,
+      "weight": 3
+    },
+    {
+      "suffix": "waxed_quilting",
+      "name": "Waxed Quilting",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/additional_padding_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_waxed_quilting",
+      "id": "armor_upgrade.oe_waxed_quilting",
+      "price": 2,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 10,
+      "weight": 2
+    },
+    {
+      "suffix": "balanced_strapping",
+      "name": "Balanced Strapping",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/leather_neckguard_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_balanced_strapping",
+      "id": "armor_upgrade.oe_balanced_strapping",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 0,
+      "weight": 0
+    },
+    {
+      "suffix": "cross_stitched_lining",
+      "name": "Cross-Stitched Lining",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/additional_padding_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_cross_stitched_lining",
+      "id": "armor_upgrade.oe_cross_stitched_lining",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 0,
+      "weight": 1
+    },
+    {
+      "suffix": "runners_padding",
+      "name": "Runner's Padding",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/additional_padding_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_runners_padding",
+      "id": "armor_upgrade.oe_runners_padding",
+      "price": 2,
+      "day": 13,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 10,
+      "weight": 1
+    },
+    {
+      "suffix": "butted_plates",
+      "name": "Butted Plates",
+      "category": "attachment",
+      "base": "scripts/items/armor_upgrades/metal_plating_upgrade",
+      "script": "scripts/items/armor_upgrades/oe_butted_plates",
+      "id": "armor_upgrade.oe_butted_plates",
+      "price": 2,
+      "day": 31,
+      "count": 1,
+      "dlc": [],
+      "attachment": true,
+      "armor": 25,
+      "weight": 2
+    },
+    {
+      "suffix": "close_cast_net",
+      "name": "Close-Cast Net",
+      "category": "tool",
+      "base": "scripts/items/tools/reinforced_throwing_net",
+      "script": "scripts/items/tools/oe_close_cast_net",
+      "id": "tool.oe_close_cast_net",
+      "price": 1,
+      "day": 13,
+      "count": 1,
+      "dlc": [
+        "Unhold"
+      ]
+    },
+    {
+      "suffix": "quick_smoke_pot",
+      "name": "Quick Smoke Pot",
+      "category": "tool",
+      "base": "scripts/items/tools/smoke_bomb_item",
+      "script": "scripts/items/tools/oe_quick_smoke_pot",
+      "id": "tool.oe_quick_smoke_pot",
+      "price": 1,
+      "day": 31,
+      "count": 1,
+      "dlc": [
+        "Desert"
+      ]
+    },
+    {
+      "suffix": "stillhand_draught",
+      "name": "Stillhand Draught",
+      "category": "preparation",
+      "script": "scripts/items/accessory/oe_stillhand_draught",
+      "id": "accessory.oe_stillhand_draught",
+      "price": 1,
+      "day": 13,
+      "count": 2,
+      "dlc": []
+    },
+    {
+      "suffix": "bitter_courage",
+      "name": "Bitter Courage",
+      "category": "preparation",
+      "script": "scripts/items/accessory/oe_bitter_courage",
+      "id": "accessory.oe_bitter_courage",
+      "price": 1,
+      "day": 13,
+      "count": 2,
+      "dlc": []
+    },
+    {
+      "suffix": "long_breath",
+      "name": "Long Breath",
+      "category": "preparation",
+      "script": "scripts/items/accessory/oe_long_breath",
+      "id": "accessory.oe_long_breath",
+      "price": 1,
+      "day": 31,
+      "count": 2,
+      "dlc": []
+    },
+    {
+      "suffix": "guards_cordial",
+      "name": "Guard's Cordial",
+      "category": "preparation",
+      "script": "scripts/items/accessory/oe_guards_cordial",
+      "id": "accessory.oe_guards_cordial",
+      "price": 1,
+      "day": 31,
+      "count": 2,
+      "dlc": []
+    }
+  ]
+}

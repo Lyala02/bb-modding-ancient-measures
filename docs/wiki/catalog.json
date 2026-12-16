@@ -1,0 +1,601 @@
+{
+  "version": "0.12.1",
+  "custom_profiles": [
+    {
+      "name": "Factor's Narrowblade",
+      "id": "weapon.oe_narrowblade",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/arming_sword",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 40,
+        "ArmorDamageMult": 0.8,
+        "DirectDamageMult": 0.25,
+        "StaminaModifier": -5,
+        "ConditionMax": 56.0,
+        "Value": 1250,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "narrowblade",
+      "image": "assets/narrowblade.png",
+      "source": "../../mod/scripts/items/weapons/oe_narrowblade.nut",
+      "description": "A narrow blade made for finding the gaps in mail. Light in the hand, it gives up some weight in the cut."
+    },
+    {
+      "name": "Cartman's Hanger",
+      "id": "weapon.oe_cartmans_hanger",
+      "category": "weapon",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/falchion",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 40,
+        "ArmorDamageMult": 0.9,
+        "DirectDamageMult": 0.15,
+        "StaminaModifier": -6,
+        "ConditionMax": 48.0,
+        "Value": 500,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "cartmans_hanger",
+      "image": "assets/cartmans_hanger.png",
+      "source": "../../mod/scripts/items/weapons/oe_cartmans_hanger.nut",
+      "description": "A thick-backed hanger carried beneath a wagon seat. Its edge bites into armor rather better than the man behind it."
+    },
+    {
+      "name": "Longpoint Spear",
+      "id": "weapon.oe_longpoint_spear",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/fighting_spear",
+      "current_stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 35,
+        "ArmorDamageMult": 1.0,
+        "DirectDamageMult": 0.25,
+        "StaminaModifier": -10,
+        "ConditionMax": 72.0,
+        "Value": 2250,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "longpoint_spear",
+      "image": "assets/longpoint_spear.png",
+      "source": "../../mod/scripts/items/weapons/oe_longpoint_spear.nut",
+      "description": "A slim spearhead fitted to a carefully straightened shaft. Placing the point is easy enough; keeping it steady takes work."
+    },
+    {
+      "name": "Watchman's Hook",
+      "id": "weapon.oe_watch_hook",
+      "category": "weapon",
+      "price_tallies": 4,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/billhook",
+      "current_stats": {
+        "RegularDamage": 55,
+        "RegularDamageMax": 75,
+        "ArmorDamageMult": 1.4,
+        "DirectDamageMult": 0.3,
+        "StaminaModifier": -12,
+        "ChanceToHitHead": 5,
+        "RangeMax": 2,
+        "ConditionMax": 72.0,
+        "Value": 1400
+      },
+      "slug": "watch_hook",
+      "image": "assets/watch_hook.png",
+      "source": "../../mod/scripts/items/weapons/oe_watch_hook.nut",
+      "description": "A shortened bill with a heavy hook and a stout crosspiece. It is easier to keep between oneself and trouble, though it strikes with less force."
+    },
+    {
+      "name": "Narrowbit Axe",
+      "id": "weapon.oe_narrowbit_axe",
+      "category": "weapon",
+      "price_tallies": 4,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/fighting_axe",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 50,
+        "ArmorDamageMult": 1.15,
+        "DirectDamageMult": 0.35,
+        "StaminaModifier": -12,
+        "ConditionMax": 80.0,
+        "Value": 2800,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "narrowbit_axe",
+      "image": "assets/narrowbit_axe.png",
+      "source": "../../mod/scripts/items/weapons/oe_narrowbit_axe.nut",
+      "description": "A narrow axe with a long, keen beard. It finds flesh through broken mail, but lacks the broad bite of a fighting axe."
+    },
+    {
+      "name": "Rivet Hammer",
+      "id": "weapon.oe_rivet_hammer",
+      "category": "weapon",
+      "price_tallies": 4,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/warhammer",
+      "current_stats": {
+        "RegularDamage": 25,
+        "RegularDamageMax": 35,
+        "ArmorDamageMult": 3.0,
+        "DirectDamageMult": 0.4,
+        "StaminaModifier": -8,
+        "ConditionMax": 100.0,
+        "Value": 2300,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "rivet_hammer",
+      "image": "assets/rivet_hammer.png",
+      "source": "../../mod/scripts/items/weapons/oe_rivet_hammer.nut",
+      "description": "An armorer's heavy striking face, set opposite a short beak. Good for spoiling plate; less good for reaching what lies beneath it."
+    },
+    {
+      "name": "Counterweight Mace",
+      "id": "weapon.oe_counterweight_mace",
+      "category": "weapon",
+      "price_tallies": 4,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/winged_mace",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 50,
+        "ArmorDamageMult": 1.1,
+        "DirectDamageMult": 0.4,
+        "StaminaModifier": -8,
+        "ConditionMax": 80.0,
+        "Value": 2000,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "counterweight_mace",
+      "image": "assets/counterweight_mace.png",
+      "source": "../../mod/scripts/items/weapons/oe_counterweight_mace.nut",
+      "description": "A small weight below the grip brings the flanged head back into line. A handy weapon for repeated blows, if a little light in the head."
+    },
+    {
+      "name": "Split-Link Flail",
+      "id": "weapon.oe_split_link_flail",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/flail",
+      "current_stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 45,
+        "ArmorDamageMult": 1.0,
+        "DirectDamageMult": 0.3,
+        "StaminaModifier": -8,
+        "ChanceToHitHead": 15,
+        "ConditionMax": 72.0,
+        "Value": 1300,
+        "RangeMax": 1
+      },
+      "slug": "split_link_flail",
+      "image": "assets/split_link_flail.png",
+      "source": "../../mod/scripts/items/weapons/oe_split_link_flail.nut",
+      "description": "A short, closely fitted chain carries a broad iron head. Less wild in its swing than most flails, and every bit as tiresome to carry."
+    },
+    {
+      "name": "Seamknife",
+      "id": "weapon.oe_seamknife",
+      "category": "weapon",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/rondel_dagger",
+      "current_stats": {
+        "RegularDamage": 15,
+        "RegularDamageMax": 35,
+        "ArmorDamageMult": 0.7,
+        "DirectDamageMult": 0.2,
+        "ConditionMax": 50.0,
+        "Value": 400,
+        "StaminaModifier": 0,
+        "RangeMax": 1,
+        "ChanceToHitHead": 0
+      },
+      "slug": "seamknife",
+      "image": "assets/seamknife.png",
+      "source": "../../mod/scripts/items/weapons/oe_seamknife.nut",
+      "description": "A thin, stiff knife with a plain wooden grip. Made for patient work along the seams of armor, rather than a deep, hurried wound."
+    },
+    {
+      "name": "Traveller's Crossbow",
+      "id": "weapon.oe_travellers_crossbow",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/crossbow",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 55,
+        "ArmorDamageMult": 0.7,
+        "DirectDamageMult": 0.5,
+        "StaminaModifier": -5,
+        "RangeMax": 6,
+        "ConditionMax": 48.0,
+        "Value": 750,
+        "ChanceToHitHead": 0
+      },
+      "slug": "travellers_crossbow",
+      "image": "assets/travellers_crossbow.png",
+      "source": "../../mod/scripts/items/weapons/oe_travellers_crossbow.nut",
+      "description": "A crossbow with a light stock and a modest prod. A welcome burden on a long road, though its bolts arrive with less authority."
+    },
+    {
+      "name": "Blackwood Bow",
+      "id": "weapon.oe_blackwood_bow",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/hunting_bow",
+      "current_stats": {
+        "RegularDamage": 35,
+        "RegularDamageMax": 55,
+        "ArmorDamageMult": 0.55,
+        "DirectDamageMult": 0.35,
+        "StaminaModifier": -6,
+        "RangeMax": 7,
+        "ConditionMax": 80.0,
+        "Value": 600,
+        "ChanceToHitHead": 0
+      },
+      "slug": "blackwood_bow",
+      "image": "assets/blackwood_bow.png",
+      "source": "../../mod/scripts/items/weapons/oe_blackwood_bow.nut",
+      "description": "A dark bow with a carefully bound grip. A patient archer can hold a fine line with it, at the cost of a longer, tiring draw."
+    },
+    {
+      "name": "Broadhead Javelins",
+      "id": "weapon.oe_broadhead_javelins",
+      "category": "weapon",
+      "price_tallies": 3,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "base_script": "scripts/items/weapons/javelin",
+      "current_stats": {
+        "RegularDamage": 30,
+        "RegularDamageMax": 40,
+        "ArmorDamageMult": 0.9,
+        "DirectDamageMult": 0.35,
+        "StaminaModifier": -6,
+        "RangeMax": 4,
+        "Ammo": 4,
+        "AmmoMax": 4,
+        "Value": 200,
+        "ChanceToHitHead": 0
+      },
+      "slug": "broadhead_javelins",
+      "image": "assets/broadhead_javelins.png",
+      "source": "../../mod/scripts/items/weapons/oe_broadhead_javelins.nut",
+      "description": "Four javelins tipped with broad iron heads. They tear at armor well enough, but their weight leaves less room in the bundle."
+    },
+    {
+      "name": "Mail Gussets",
+      "id": "armor_upgrade.oe_mail_gussets",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "current_effect": "+20 body armour / -3 max Fatigue; body-hit injury threshold ×1.05.",
+      "slug": "mail_gussets",
+      "image": "assets/mail_gussets.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_mail_gussets.nut"
+    },
+    {
+      "name": "Waxed Quilting",
+      "id": "armor_upgrade.oe_waxed_quilting",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "current_effect": "+10 body armour / -2 max Fatigue; ranged body-hit received damage ×0.95.",
+      "slug": "waxed_quilting",
+      "image": "assets/waxed_quilting.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_waxed_quilting.nut"
+    },
+    {
+      "name": "Balanced Strapping",
+      "id": "armor_upgrade.oe_balanced_strapping",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "current_effect": "0 armour/base cost; recovers up to2 points of the armour equipment Fatigue penalty, never positive Fatigue.",
+      "slug": "balanced_strapping",
+      "image": "assets/balanced_strapping.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_balanced_strapping.nut"
+    },
+    {
+      "name": "Cross-Stitched Lining",
+      "id": "armor_upgrade.oe_cross_stitched_lining",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "current_effect": "0 armour / -1 max Fatigue; +5 Resolve while equipped.",
+      "slug": "cross_stitched_lining",
+      "image": "assets/cross_stitched_lining.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_cross_stitched_lining.nut"
+    },
+    {
+      "name": "Runner's Padding",
+      "id": "armor_upgrade.oe_runners_padding",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "current_effect": "+10 body armour / -1 max Fatigue; +5 Initiative while equipped.",
+      "slug": "runners_padding",
+      "image": "assets/runners_padding.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_runners_padding.nut"
+    },
+    {
+      "name": "Butted Plates",
+      "id": "armor_upgrade.oe_butted_plates",
+      "category": "attachment",
+      "price_tallies": 2,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "current_effect": "+25 body armour / -2 max Fatigue; no other effect.",
+      "slug": "butted_plates",
+      "image": "assets/butted_plates.png",
+      "source": "../../mod/scripts/items/armor_upgrades/oe_butted_plates.nut"
+    },
+    {
+      "name": "Close-Cast Net",
+      "id": "tool.oe_close_cast_net",
+      "category": "tool",
+      "price_tallies": 1,
+      "minimum_day": 13,
+      "quantity_per_purchase": 1,
+      "current_effect": "Reinforced net; range 2; 4 AP and 20 base Fatigue.",
+      "slug": "close_cast_net",
+      "image": "assets/close_cast_net.png",
+      "source": "../../mod/scripts/items/tools/oe_close_cast_net.nut"
+    },
+    {
+      "name": "Quick Smoke Pot",
+      "id": "tool.oe_quick_smoke_pot",
+      "category": "tool",
+      "price_tallies": 1,
+      "minimum_day": 31,
+      "quantity_per_purchase": 1,
+      "current_effect": "Native smoke effect; range 2; 5 AP and 15 base Fatigue.",
+      "slug": "quick_smoke_pot",
+      "image": "assets/quick_smoke_pot.png",
+      "source": "../../mod/scripts/items/tools/oe_quick_smoke_pot.nut"
+    },
+    {
+      "name": "Stillhand Draught",
+      "id": "accessory.oe_stillhand_draught",
+      "category": "preparation",
+      "price_tallies": 1,
+      "minimum_day": 13,
+      "quantity_per_purchase": 2,
+      "current_effect": "+5 Ranged Skill / -5 Melee Skill",
+      "duration": "Next battle the brother actually enters; menu/reserve does not consume it",
+      "stacking": "One Exchange draught at a time; native sickness check; distinct native drug effects can stack",
+      "slug": "stillhand_draught",
+      "image": "assets/stillhand_draught.png",
+      "source": "../../mod/scripts/items/accessory/oe_stillhand_draught.nut"
+    },
+    {
+      "name": "Bitter Courage",
+      "id": "accessory.oe_bitter_courage",
+      "category": "preparation",
+      "price_tallies": 1,
+      "minimum_day": 13,
+      "quantity_per_purchase": 2,
+      "current_effect": "+10 Resolve / -5 Initiative",
+      "duration": "Next battle the brother actually enters; menu/reserve does not consume it",
+      "stacking": "One Exchange draught at a time; native sickness check; distinct native drug effects can stack",
+      "slug": "bitter_courage",
+      "image": "assets/bitter_courage.png",
+      "source": "../../mod/scripts/items/accessory/oe_bitter_courage.nut"
+    },
+    {
+      "name": "Long Breath",
+      "id": "accessory.oe_long_breath",
+      "category": "preparation",
+      "price_tallies": 1,
+      "minimum_day": 31,
+      "quantity_per_purchase": 2,
+      "current_effect": "+10 max Fatigue / -5 Initiative; does not remove accumulated Fatigue",
+      "duration": "Next battle the brother actually enters; menu/reserve does not consume it",
+      "stacking": "One Exchange draught at a time; native sickness check; distinct native drug effects can stack",
+      "slug": "long_breath",
+      "image": "assets/long_breath.png",
+      "source": "../../mod/scripts/items/accessory/oe_long_breath.nut"
+    },
+    {
+      "name": "Guard's Cordial",
+      "id": "accessory.oe_guards_cordial",
+      "category": "preparation",
+      "price_tallies": 1,
+      "minimum_day": 31,
+      "quantity_per_purchase": 2,
+      "current_effect": "+3 Melee Defence / -10 Initiative",
+      "duration": "Next battle the brother actually enters; menu/reserve does not consume it",
+      "stacking": "One Exchange draught at a time; native sickness check; distinct native drug effects can stack",
+      "slug": "guards_cordial",
+      "image": "assets/guards_cordial.png",
+      "source": "../../mod/scripts/items/accessory/oe_guards_cordial.nut"
+    }
+  ],
+  "economy": {
+    "intro_reward": 3,
+    "intro_earliest_day": 10,
+    "intro_retry_gap": 7,
+    "first_broker_delay": 3,
+    "meeting_days": 5,
+    "next_visit_from_opening_days": 18,
+    "rotating_goods_rows": 6,
+    "work_per_meeting": 1,
+    "receipts_retained": 8,
+    "reports_retained": 4
+  },
+  "work": [
+    {
+      "kind": "recovery",
+      "reward_tallies": 2,
+      "deadline_days": 7
+    },
+    {
+      "kind": "dispatch",
+      "reward_tallies": 1,
+      "deadline_days": 7
+    },
+    {
+      "kind": "verification",
+      "reward_tallies": 2,
+      "deadline_days": 7
+    },
+    {
+      "kind": "collection",
+      "plan": "onward",
+      "reward_tallies": 1,
+      "deadline_days": 10
+    },
+    {
+      "kind": "collection",
+      "plan": "carry",
+      "reward_tallies": 2,
+      "deadline_days": 10
+    }
+  ],
+  "images": [
+    {
+      "file": "assets/balanced_strapping.png",
+      "sha256": "21a93a184afbacea3b5cb6e706ca3bbf730b920af06b9f116c9dbecf0b5d0ecd"
+    },
+    {
+      "file": "assets/bitter_courage.png",
+      "sha256": "bde11564f10e2a798a58b93a5065b42132b02d9d6b0f0bc97d1097706dcaf12f"
+    },
+    {
+      "file": "assets/blackwood_bow.png",
+      "sha256": "b2b1a528301cfe48e982e6e38e83dc23ee04ec26f54d66aaaaa376980540f6aa"
+    },
+    {
+      "file": "assets/broadhead_javelins.png",
+      "sha256": "84f3a6a0d61ae6aa4b005f1d5447acaa0444f20952313a5854d41dc26729fec8"
+    },
+    {
+      "file": "assets/butted_plates.png",
+      "sha256": "90be79a85c20b88c2b5b5d6a5bf4484ae5b34100cadd850fa0ab2eeaeaa82f40"
+    },
+    {
+      "file": "assets/cartmans_hanger.png",
+      "sha256": "a814a3f98c2a68fe9b63a3461e486508f08ecf48f5806b2c87f885404130d974"
+    },
+    {
+      "file": "assets/close_cast_net.png",
+      "sha256": "ce85eae339714359b65afe861a010885243d920da35f62de89aca18ec47fc2e7"
+    },
+    {
+      "file": "assets/counterweight_mace.png",
+      "sha256": "255658626522a7f9db504670fd8af71b06563a0fc0ff0ed8ac31db4d3c47c706"
+    },
+    {
+      "file": "assets/cross_stitched_lining.png",
+      "sha256": "637777679bf524d6f6fe5f0b8d64bbcdd42dc9e3a7da13c065a60f30400822fa"
+    },
+    {
+      "file": "assets/factor.png",
+      "sha256": "270fd96fd77e6efb5f3a80ff1bd972bbec828cc49bd3264db4b31388ceba6e85"
+    },
+    {
+      "file": "assets/guards_cordial.png",
+      "sha256": "13af3ea74ffdb3465ee5e94362647e73bc658cf74a7bca9cf346fabfd8f7192a"
+    },
+    {
+      "file": "assets/long_breath.png",
+      "sha256": "41ea1a9cf84c6719bc4e365e50f0f888413b7cd1b52d9aa49def085ea67fd190"
+    },
+    {
+      "file": "assets/longpoint_spear.png",
+      "sha256": "54a55cede4870ee6b0cc6d369f7a4a867f96e97896177420a5c95a902c35a82b"
+    },
+    {
+      "file": "assets/mail_gussets.png",
+      "sha256": "f21569012e20b99dd91c9519ed3923ec934ccf185011bc4f1f7b886098ce9e36"
+    },
+    {
+      "file": "assets/narrowbit_axe.png",
+      "sha256": "9aa74a794c31aeedb1f1cd83fba1466ccee4d5b56cae3621f1a2d2ca73175609"
+    },
+    {
+      "file": "assets/narrowblade.png",
+      "sha256": "9415a0992fa6f52c8bbe1757aa6b482740736a20ecf868284a90c46563db04c5"
+    },
+    {
+      "file": "assets/quick_smoke_pot.png",
+      "sha256": "5f94dd5fded2257c05cb710d511a96849ed760458ac601b0033953d2f0b729fb"
+    },
+    {
+      "file": "assets/rivet_hammer.png",
+      "sha256": "e6ad9792d9f9c64ceee26353bc52581c3e42ebc1ec779d72ab2d61e9655a5566"
+    },
+    {
+      "file": "assets/runners_padding.png",
+      "sha256": "a8f05641f77a06ea708c7bb67d499c27b892820331d91fb7eb38db43703391b2"
+    },
+    {
+      "file": "assets/sealed-case.png",
+      "sha256": "49da0e0858840c9960c8b4717f6ba98b540dcf35638b3aaf4e5a3e3c295eb5f9"
+    },
+    {
+      "file": "assets/seamknife.png",
+      "sha256": "13822aa7530ce352e0d3489acecb4ae2b19a6994df6719fca754ac6216485add"
+    },
+    {
+      "file": "assets/split_link_flail.png",
+      "sha256": "c6ba0d2544f82ff8c43e23733cc2267b7e1185a2b162907f3d62f04ced6d24b9"
+    },
+    {
+      "file": "assets/stillhand_draught.png",
+      "sha256": "ecf2fc36eae767bb9acb56ebd1ccb50f9e92a2db8c6f3fabd9742c0a72a2cca8"
+    },
+    {
+      "file": "assets/tallies.png",
+      "sha256": "e1e97f8336a3b0fa5f9ffb62c7fc454cd2a40dcfaac7c9d7284257079ae6dc92"
+    },
+    {
+      "file": "assets/travellers_crossbow.png",
+      "sha256": "35fe187b911eca3ec5e635c9dc3bf43c31ddb181266d3e770d1d3fb6e78fc192"
+    },
+    {
+      "file": "assets/watch_hook.png",
+      "sha256": "1b8e37815e30c16e8520f4c1444708ede133cd2b336638a29874cc44f3c7722e"
+    },
+    {
+      "file": "assets/waxed_quilting.png",
+      "sha256": "36711ad31de009aeba17fbd6b468b892ca4f0b8d589a57a02b05804198bf48f3"
+    },
+    {
+      "file": "assets/wayfinder.png",
+      "sha256": "3c7c77bc2ac7cd3ffbbd5c17c86e72c92a905977ebac9cbe875a12ae43c8525e"
+    }
+  ]
+}

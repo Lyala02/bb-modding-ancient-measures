@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "basis": "Private local vanilla 1.5.2.3 parent brushes; numeric silhouette measurements only, alpha >=64. Principal-axis extent and covered-pixel count. Neither metric alone proves native appearance or human acceptance. Bow reference also has an arrow, so its lower area floor is deliberate.",
+  "weapons": [
+    {
+      "id": "narrowblade",
+      "native_length": 73.57,
+      "native_area": 599,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "cartmans_hanger",
+      "native_length": 67.67,
+      "native_area": 563,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "longpoint_spear",
+      "native_length": 94.39,
+      "native_area": 737,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.65,
+        1.2
+      ]
+    },
+    {
+      "id": "watch_hook",
+      "native_length": 127.44,
+      "native_area": 1536,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "narrowbit_axe",
+      "native_length": 75.88,
+      "native_area": 838,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "rivet_hammer",
+      "native_length": 65.61,
+      "native_area": 644,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "counterweight_mace",
+      "native_length": 70.45,
+      "native_area": 615,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "split_link_flail",
+      "native_length": 73.35,
+      "native_area": 838,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "seamknife",
+      "native_length": 60.1,
+      "native_area": 383,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "travellers_crossbow",
+      "native_length": 51.56,
+      "native_area": 721,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    },
+    {
+      "id": "blackwood_bow",
+      "native_length": 75.66,
+      "native_area": 1168,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.4,
+        1.2
+      ]
+    },
+    {
+      "id": "broadhead_javelins",
+      "native_length": 69.35,
+      "native_area": 673,
+      "length_ratio": [
+        0.92,
+        1.1
+      ],
+      "area_ratio": [
+        0.75,
+        1.2
+      ]
+    }
+  ]
+}

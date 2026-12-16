@@ -1,0 +1,7 @@
+# Sealed case
+
+Generated on 26 October 2026 with the built-in image generation tool and the imagegen skill. The retained transparent master is `bonded-case-master.png`; `exports.json` binds its hash and the two runtime exports. Root inspected the master and 140-pixel inspection export. Human taste approval remains separate.
+
+Prompt: Use case: stylized-concept. Asset type: single medieval inventory item icon for a Battle Brothers mod, with genuinely transparent background. One small closed rectangular wooden dispatch case, worn dark brown wood with simple iron corner straps, a single tied cord and one plain dull red wax seal over the lid. No crest, no readable writing, no letters, no coins, no glow. Hand drawn heavy black ink contours and muted earthy watercolor shading, coarse restrained brush texture consistent with grounded late medieval game item art. Three-quarter slightly overhead view, one coherent isolated object, broad readable silhouette that still reads at 70 by 70 pixels. Center the object with modest transparent margin; no frame, no UI, no extra objects, no floor, no cast-shadow background.
+
+`tools/bonded_art.py` crops transparent bounds, centers the retained pixels and exports 70- and 140-pixel PNGs. It does not synthesize or repaint artwork. Existing approved broker and catalogue pixels are unchanged. The optional shared collection painting was omitted; existing broker portraits identify the actual speaker.

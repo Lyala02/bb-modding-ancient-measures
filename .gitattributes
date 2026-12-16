@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.png -text
+*.zip -text
+
+# Match package and test inputs byte for byte in a fresh checkout.
+/mod/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/modder/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tools/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tests/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/assets-source/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/catalogue/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol

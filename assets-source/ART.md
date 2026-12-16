@@ -1,0 +1,19 @@
+# Old Exchange artwork
+
+Created with the built-in image generation tool on 18 October 2026 using the `imagegen` skill. Retained masters are [broker-master.png](broker-master.png) and [tally-master.png](tally-master.png). The transparent tally master retains its generated alpha. These are provisional game assets; human artwork acceptance remains pending.
+
+0.2 adds [wayfinder-master.png](wayfinder-master.png), generated with the same built-in tool and skill on 18 October 2026. It is an original portrait, not a replacement of the Factor. Event and screen exports are `mod/gfx/ui/events/oe_wayfinder.png` at 210×210 and `mod/gfx/ui/old_exchange/oe_wayfinder_420.png` at 420×420. The master was copied into this repository from the tool's generated-images directory. Exports were inspected in browser layouts; human game-art acceptance remains pending.
+
+`tools/export_art.py` produces deterministic size exports with Lanczos resampling: the native event illustration is 210×210, the event reward icon 28×28, and the screen uses 420×420 and 64×64 versions. [exports.json](exports.json) identifies the exact exported hashes. Masters, prompts, and this provenance file are excluded from the game package.
+
+## Final broker prompt
+
+Use case: illustration-story. Create a square Battle Brothers event illustration for a grounded medieval hidden trade network, on a pale aged parchment background. Hand drawn black ink contours, restrained sepia and muted earth watercolor washes, coarse brushwork, readable at 210 by 210 pixels. A weathered middle-aged roadside broker in a plain brown wool coat sits at a rough table in an inn doorway, holding two small notched split wooden tally sticks above a closed leather ledger. Three-quarter bust composition with table visible. Practical, wary and human, no villain caricature, no jewelry or fantasy magic, no coins featured, no runes, no lettering, no text, no decorative frame. The scene should feel like an in-world ink and watercolor vignette, with edges fading softly into parchment. Single coherent illustration, no sheet, no UI mockup.
+
+## Final Wayfinder prompt
+
+Use case: illustration-story. Asset type: one square 1024 by 1024 medieval game event illustration for the Wayfinder, a practical female contact in a hidden trade network. Create a coherent hand drawn black ink and muted sepia watercolor vignette on pale aged parchment, coarse crosshatching and brushwork, grounded late medieval clothing, readable at 210 pixels. A weathered woman around forty in a plain hooded brown wool traveling cloak sits at the corner of a rough roadside inn table. Her face is alert, lined and human, short loose dark hair, no glamour. She holds a folded road report in one hand and rests the other hand beside a single sealed dispatch on the table. Three-quarter bust, hands and table visible, eye directed toward an approaching traveler. A faint timber inn doorway and distant road behind her, fading softly into parchment edges. Restrained brown and gray earth palette, paper stays light. No readable letters or numerals, no map text, no coins, no magic or glow, no ornate costume or jewelry, no frame, no watermarks, no modern objects. One character, one finished illustration, no sheet or UI mockup.
+
+## Final tally prompt
+
+Use case: stylized-concept. Create one small inventory currency icon for a grounded medieval game. Two short matched split wooden tally sticks, dark worn brown hardwood, tied loosely with one plain cord at one end, five deep visible cut notches across the edges, a pale split surface revealing the irregular matching grain. Strong compact silhouette, diagonally oriented, hand painted with thick dark ink outlines, restrained warm brown colors, soft minimal shading, readable at 28 pixels. Centered and isolated on a genuinely transparent background, ample clear margin. No text, no numerals, no runes, no glow, no circular coin, no background, no border, no shadow outside the object.

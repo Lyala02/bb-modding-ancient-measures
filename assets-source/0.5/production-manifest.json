@@ -1,0 +1,548 @@
+{
+  "schema": 1,
+  "human_approval": false,
+  "tool": "built-in image_gen",
+  "config_sha256": "2a8f34da8244e5557e59462f515b6a0b9fff1cc15b9d2328e2bc6949b5d0c4c9",
+  "prompts_sha256": "afa0ae9fe7fdad31f5c4bc2e7b4a53bb06655f63c2d45e529f3283cc23a3438f",
+  "assets": [
+    {
+      "file": "mod/gfx/ui/items/old_exchange/narrowblade_70x70.png",
+      "sha256": "9415a0992fa6f52c8bbe1757aa6b482740736a20ecf868284a90c46563db04c5",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/narrowblade.png",
+      "master_sha256": "c5f3d3f0544936ad91861b4318cab9f5b25e9959d97975023eaac813b56e0b1a"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/narrowblade.png",
+      "sha256": "b45db8866b27b1784316b497133ddd241373bd0f68e8ba2995b07b1b5b20ff97",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/narrowblade.png",
+      "master_sha256": "c5f3d3f0544936ad91861b4318cab9f5b25e9959d97975023eaac813b56e0b1a"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_narrowblade.png",
+      "sha256": "98dea8b6c62103167264f18a68fa23fcc92931c3e2a2d46cb238a115ebd454fe",
+      "size": [
+        47,
+        72
+      ],
+      "master": "assets-source/0.5/masters/narrowblade.png",
+      "master_sha256": "c5f3d3f0544936ad91861b4318cab9f5b25e9959d97975023eaac813b56e0b1a"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/cartmans_hanger_70x70.png",
+      "sha256": "a814a3f98c2a68fe9b63a3461e486508f08ecf48f5806b2c87f885404130d974",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/cartmans_hanger.png",
+      "master_sha256": "42b4697a2e77f093a9f6770879d01b6849f92fbcf42888c24662068763f9a8fa"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/cartmans_hanger.png",
+      "sha256": "1204eea834edb40c3e4956384d10cde33ae1eecb1990c7d0e577149ec443a9c7",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/cartmans_hanger.png",
+      "master_sha256": "42b4697a2e77f093a9f6770879d01b6849f92fbcf42888c24662068763f9a8fa"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_cartmans_hanger.png",
+      "sha256": "d1f6e4e574ec2055d520ea9f4b34d7b0065e17f178cc0c87d14dfb6072bab78b",
+      "size": [
+        49,
+        63
+      ],
+      "master": "assets-source/0.5/masters/cartmans_hanger.png",
+      "master_sha256": "42b4697a2e77f093a9f6770879d01b6849f92fbcf42888c24662068763f9a8fa"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/longpoint_spear_70x70.png",
+      "sha256": "54a55cede4870ee6b0cc6d369f7a4a867f96e97896177420a5c95a902c35a82b",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/longpoint_spear-v2.png",
+      "master_sha256": "3feff7eb0536a62b2d2141fdde3a6971c28f65dae03dee21c5e3a0c19a27fefe"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/longpoint_spear.png",
+      "sha256": "cb2fcebaba60822365faed8a84a71e01864c1c9ff9fe24c58903cf6d43db8a96",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/longpoint_spear-v2.png",
+      "master_sha256": "3feff7eb0536a62b2d2141fdde3a6971c28f65dae03dee21c5e3a0c19a27fefe"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_longpoint_spear.png",
+      "sha256": "c499c186234ac1ad5b2965b56f93c7ffc4edba54a580060072e88fe4b37b842e",
+      "size": [
+        63,
+        83
+      ],
+      "master": "assets-source/0.5/masters/longpoint_spear-v2.png",
+      "master_sha256": "3feff7eb0536a62b2d2141fdde3a6971c28f65dae03dee21c5e3a0c19a27fefe"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/watch_hook_70x70.png",
+      "sha256": "1b8e37815e30c16e8520f4c1444708ede133cd2b336638a29874cc44f3c7722e",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/watch_hook.png",
+      "master_sha256": "71032de821f96ad6a5317d27c97b22c5b36a83ac6dd7b7353f4c94439a592095"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/watch_hook.png",
+      "sha256": "3881758d2a3b5596d1054e94a3c750d5837df62ccafa9731e646a8c132901bd9",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/watch_hook.png",
+      "master_sha256": "71032de821f96ad6a5317d27c97b22c5b36a83ac6dd7b7353f4c94439a592095"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_watch_hook.png",
+      "sha256": "9e0eaa8e9b6818cf7e1d0e8811a0f154cd1e4ae39f2d4c1d5dde0244d71f893a",
+      "size": [
+        72,
+        124
+      ],
+      "master": "assets-source/0.5/masters/watch_hook.png",
+      "master_sha256": "71032de821f96ad6a5317d27c97b22c5b36a83ac6dd7b7353f4c94439a592095"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/narrowbit_axe_70x70.png",
+      "sha256": "9aa74a794c31aeedb1f1cd83fba1466ccee4d5b56cae3621f1a2d2ca73175609",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/narrowbit_axe.png",
+      "master_sha256": "bc2206ae8f817902852fabc901be8b6acaa4d08bb777cd9c58c22d1cab7938d7"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/narrowbit_axe.png",
+      "sha256": "ef1eedecc47921af91fe70e4f23045847664421978039bab6fe4adc872aa8b40",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/narrowbit_axe.png",
+      "master_sha256": "bc2206ae8f817902852fabc901be8b6acaa4d08bb777cd9c58c22d1cab7938d7"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_narrowbit_axe.png",
+      "sha256": "54b990a597581f44e21c54e8be6aa6abcd8e14ec47cd3b661bd68823b2d2a917",
+      "size": [
+        56,
+        80
+      ],
+      "master": "assets-source/0.5/masters/narrowbit_axe.png",
+      "master_sha256": "bc2206ae8f817902852fabc901be8b6acaa4d08bb777cd9c58c22d1cab7938d7"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/rivet_hammer_70x70.png",
+      "sha256": "e6ad9792d9f9c64ceee26353bc52581c3e42ebc1ec779d72ab2d61e9655a5566",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/rivet_hammer.png",
+      "master_sha256": "365092d0de7a984f2672f5530b7199e45cd557742dbc8b549aeecfbc647382ee"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/rivet_hammer.png",
+      "sha256": "9a5a7cfd85d6284572997dd3ea10d3cbe07ec1998042c6d3d8d3cc77711e144d",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/rivet_hammer.png",
+      "master_sha256": "365092d0de7a984f2672f5530b7199e45cd557742dbc8b549aeecfbc647382ee"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_rivet_hammer.png",
+      "sha256": "920d67cadeb3573891c96c6507d70ce89b49e4b6333d0953ed6efd3a73fd75f4",
+      "size": [
+        45,
+        75
+      ],
+      "master": "assets-source/0.5/masters/rivet_hammer.png",
+      "master_sha256": "365092d0de7a984f2672f5530b7199e45cd557742dbc8b549aeecfbc647382ee"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/counterweight_mace_70x70.png",
+      "sha256": "255658626522a7f9db504670fd8af71b06563a0fc0ff0ed8ac31db4d3c47c706",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/counterweight_mace.png",
+      "master_sha256": "729960517aa7f3735086b7b735340ac741f0ec779b66095d876c60887aece6e0"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/counterweight_mace.png",
+      "sha256": "3d1d342329f518e819b7e161d18c65aa2634fea626f7cde44a19dc1d1128a78f",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/counterweight_mace.png",
+      "master_sha256": "729960517aa7f3735086b7b735340ac741f0ec779b66095d876c60887aece6e0"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_counterweight_mace.png",
+      "sha256": "e7926793fb05310fd4d464df46645da2e6202d2013138409cdfe9355ae366667",
+      "size": [
+        51,
+        69
+      ],
+      "master": "assets-source/0.5/masters/counterweight_mace.png",
+      "master_sha256": "729960517aa7f3735086b7b735340ac741f0ec779b66095d876c60887aece6e0"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/split_link_flail_70x70.png",
+      "sha256": "c6ba0d2544f82ff8c43e23733cc2267b7e1185a2b162907f3d62f04ced6d24b9",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/split_link_flail.png",
+      "master_sha256": "e8f8fe8af86dd73c44928d9e6ba87c707b6a7d3810392b75da7c159c8052239b"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/split_link_flail.png",
+      "sha256": "da08d1055bac7a878e1592a3631ac2a4fbad0a13ce91d45db6ef054ac241e3a3",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/split_link_flail.png",
+      "master_sha256": "e8f8fe8af86dd73c44928d9e6ba87c707b6a7d3810392b75da7c159c8052239b"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_split_link_flail.png",
+      "sha256": "bdbc3ec143cb1055744c559f047b416ff0b74972f7331992f85b316d2554fd00",
+      "size": [
+        47,
+        79
+      ],
+      "master": "assets-source/0.5/masters/split_link_flail.png",
+      "master_sha256": "e8f8fe8af86dd73c44928d9e6ba87c707b6a7d3810392b75da7c159c8052239b"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/seamknife_70x70.png",
+      "sha256": "13822aa7530ce352e0d3489acecb4ae2b19a6994df6719fca754ac6216485add",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/seamknife.png",
+      "master_sha256": "fb246d27bc3ef8e156d3c398074918537ced60decfeda9c3923bbde712706f97"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/seamknife.png",
+      "sha256": "9c99162a0d59916333cf384c16751b871097d723310bee2c6f89f75d7cd5cfec",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/seamknife.png",
+      "master_sha256": "fb246d27bc3ef8e156d3c398074918537ced60decfeda9c3923bbde712706f97"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_seamknife.png",
+      "sha256": "9132b9534cc1f7e51206b3dce77efd01cb88ef88883fec703c600a8bb60c96c9",
+      "size": [
+        52,
+        60
+      ],
+      "master": "assets-source/0.5/masters/seamknife.png",
+      "master_sha256": "fb246d27bc3ef8e156d3c398074918537ced60decfeda9c3923bbde712706f97"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/travellers_crossbow_70x70.png",
+      "sha256": "35fe187b911eca3ec5e635c9dc3bf43c31ddb181266d3e770d1d3fb6e78fc192",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/travellers_crossbow-v2.png",
+      "master_sha256": "ffd54f1546fe6923ce1de64b685cb2c08e85fff7a396f9484345195dcbd51ea3"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/travellers_crossbow.png",
+      "sha256": "a7b838a44d0c7da4c269aa8b4cf2a1e88da955aec3776c2746ecbd2732fec181",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/travellers_crossbow-v2.png",
+      "master_sha256": "ffd54f1546fe6923ce1de64b685cb2c08e85fff7a396f9484345195dcbd51ea3"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_travellers_crossbow.png",
+      "sha256": "63c726f554224bffbfe01f1ee4dfdf6072de82fd835c3b8a3050c4ff952bc998",
+      "size": [
+        56,
+        53
+      ],
+      "master": "assets-source/0.5/masters/travellers_crossbow-tactical-v3.png",
+      "master_sha256": "dba9c5ad05e322f14cc84637734630ae5be423eb8d32a25f21f847f1ec72d15e"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/blackwood_bow_70x70.png",
+      "sha256": "b2b1a528301cfe48e982e6e38e83dc23ee04ec26f54d66aaaaa376980540f6aa",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/blackwood_bow-v2.png",
+      "master_sha256": "5dfcbc61ea1b57a793aa84650104470dba0549fa66a4a61e45828aea439ac315"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/blackwood_bow.png",
+      "sha256": "dd57ca5011325d3241efa3afd7f788ee6e9f4693f651ea9e527abd5c1325f21d",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/blackwood_bow-v2.png",
+      "master_sha256": "5dfcbc61ea1b57a793aa84650104470dba0549fa66a4a61e45828aea439ac315"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_blackwood_bow.png",
+      "sha256": "0b9350a4aeda19a294c9043e83bed40ebf4188649b1fb6a21632229ba4a90628",
+      "size": [
+        54,
+        72
+      ],
+      "master": "assets-source/0.5/masters/blackwood_bow-v2.png",
+      "master_sha256": "5dfcbc61ea1b57a793aa84650104470dba0549fa66a4a61e45828aea439ac315"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/broadhead_javelins_70x70.png",
+      "sha256": "84f3a6a0d61ae6aa4b005f1d5447acaa0444f20952313a5854d41dc26729fec8",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/broadhead_javelins-v6.png",
+      "master_sha256": "00af2dd91b0536df661a6314df67a9fb6b1aa483ed459d3670412f6877c1bec5"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/broadhead_javelins.png",
+      "sha256": "0d978684a96e42be5c93682b3bb7f24dca1be6b7dda8ef98f85c97c636dbe348",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/broadhead_javelins-v6.png",
+      "master_sha256": "00af2dd91b0536df661a6314df67a9fb6b1aa483ed459d3670412f6877c1bec5"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_broadhead_javelins.png",
+      "sha256": "fa205080b6169c9e6e900aa0cc53fe235ed549e737281bd592f8dd83f6805cee",
+      "size": [
+        38,
+        74
+      ],
+      "master": "assets-source/0.5/masters/broadhead_javelins-v6.png",
+      "master_sha256": "00af2dd91b0536df661a6314df67a9fb6b1aa483ed459d3670412f6877c1bec5"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/mail_gussets_70x70.png",
+      "sha256": "f21569012e20b99dd91c9519ed3923ec934ccf185011bc4f1f7b886098ce9e36",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/mail_gussets.png",
+      "master_sha256": "d891eefd54bed50e89fe3809c313a2a3111f7f3230706a4be3ca71d9bdef72e3"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/waxed_quilting_70x70.png",
+      "sha256": "36711ad31de009aeba17fbd6b468b892ca4f0b8d589a57a02b05804198bf48f3",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/waxed_quilting.png",
+      "master_sha256": "769271f0103c6529f2914372fe7c51f5925545592d5f916fb01a385a0e61107c"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/balanced_strapping_70x70.png",
+      "sha256": "21a93a184afbacea3b5cb6e706ca3bbf730b920af06b9f116c9dbecf0b5d0ecd",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/balanced_strapping.png",
+      "master_sha256": "b8ec41685b27b0292188001588ad7fa964eb1f31455a19f9456aeade57b7d791"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/cross_stitched_lining_70x70.png",
+      "sha256": "637777679bf524d6f6fe5f0b8d64bbcdd42dc9e3a7da13c065a60f30400822fa",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/cross_stitched_lining.png",
+      "master_sha256": "9ca313852f09391723112205b3f54c89f2fd94c4ed59f6396b358d3defb50939"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/runners_padding_70x70.png",
+      "sha256": "a8f05641f77a06ea708c7bb67d499c27b892820331d91fb7eb38db43703391b2",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/runners_padding.png",
+      "master_sha256": "e3156b48cc9d6a90bb3f93c9594553a91ef2d9c78a2bd55896ba1d8aed6fc24d"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/butted_plates_70x70.png",
+      "sha256": "90be79a85c20b88c2b5b5d6a5bf4484ae5b34100cadd850fa0ab2eeaeaa82f40",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/butted_plates.png",
+      "master_sha256": "a58b575ef1165b7049c255230a1e1f7c611c60dcccada4f5e56214e032c70805"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/close_cast_net_70x70.png",
+      "sha256": "ce85eae339714359b65afe861a010885243d920da35f62de89aca18ec47fc2e7",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/close_cast_net.png",
+      "master_sha256": "8fe3b461b9cc810912c09de5a7e4631b1eca6fa6235a8e4b11d5f14da0ffdaf7"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/close_cast_net.png",
+      "sha256": "61681971c5ab10b097496ca4bfcf1757d5af46d944fcdc22573718225d4823bf",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/close_cast_net.png",
+      "master_sha256": "8fe3b461b9cc810912c09de5a7e4631b1eca6fa6235a8e4b11d5f14da0ffdaf7"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_close_cast_net.png",
+      "sha256": "7deda0c513aeabfa2b8786cb9bcbd50fe5e498aa4eddaadcb26b861e055b03f5",
+      "size": [
+        64,
+        52
+      ],
+      "master": "assets-source/0.5/masters/close_cast_net.png",
+      "master_sha256": "8fe3b461b9cc810912c09de5a7e4631b1eca6fa6235a8e4b11d5f14da0ffdaf7"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/quick_smoke_pot_70x70.png",
+      "sha256": "5f94dd5fded2257c05cb710d511a96849ed760458ac601b0033953d2f0b729fb",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/quick_smoke_pot.png",
+      "master_sha256": "a41fbb50850eb76e16dde621a9561912eca7195d7b5d898d22b08dce0382e864"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/quick_smoke_pot.png",
+      "sha256": "2537fa7c73b7e441d3c80748add9b09eddf3be523c458b13f89af86bf771e12e",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.5/masters/quick_smoke_pot.png",
+      "master_sha256": "a41fbb50850eb76e16dde621a9561912eca7195d7b5d898d22b08dce0382e864"
+    },
+    {
+      "file": "assets-source/0.5/sprites/icon_oe_quick_smoke_pot.png",
+      "sha256": "66b7aa2f153ec0957e476e9cfc983dc0f685e1b1db7ec38165c4a7769f28888b",
+      "size": [
+        36,
+        34
+      ],
+      "master": "assets-source/0.5/masters/quick_smoke_pot.png",
+      "master_sha256": "a41fbb50850eb76e16dde621a9561912eca7195d7b5d898d22b08dce0382e864"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/stillhand_draught_70x70.png",
+      "sha256": "ecf2fc36eae767bb9acb56ebd1ccb50f9e92a2db8c6f3fabd9742c0a72a2cca8",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/stillhand_draught.png",
+      "master_sha256": "67816f27f5ea223f995bdf9378ab0125892ea6103756f10720d2f40316b9c9e8"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/bitter_courage_70x70.png",
+      "sha256": "bde11564f10e2a798a58b93a5065b42132b02d9d6b0f0bc97d1097706dcaf12f",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/bitter_courage.png",
+      "master_sha256": "267bff8c14dccef32899167e021fddc0b71c51c2184b29b1f31c215110a829c3"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/long_breath_70x70.png",
+      "sha256": "41ea1a9cf84c6719bc4e365e50f0f888413b7cd1b52d9aa49def085ea67fd190",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/long_breath.png",
+      "master_sha256": "d6e80beb805cb86bf6b035176cd6a0f70d63b6e8f86e968cd6a947e81ff5b0d0"
+    },
+    {
+      "file": "mod/gfx/ui/items/old_exchange/guards_cordial_70x70.png",
+      "sha256": "13af3ea74ffdb3465ee5e94362647e73bc658cf74a7bca9cf346fabfd8f7192a",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.5/masters/guards_cordial-v2.png",
+      "master_sha256": "a91116de659a5ad2dbffa726a616a8df8a09d7bc30260856fd87818b43012c3f"
+    }
+  ],
+  "packed": {
+    "assets-source/0.5/sprites/metadata.xml": "fc45f5f18c01b3075db5a1f29e867007a84851b1d1437c501cec271cfd8535cf",
+    "assets-source/0.5/sprites/icon_oe_narrowblade.png": "98dea8b6c62103167264f18a68fa23fcc92931c3e2a2d46cb238a115ebd454fe",
+    "assets-source/0.5/sprites/icon_oe_cartmans_hanger.png": "d1f6e4e574ec2055d520ea9f4b34d7b0065e17f178cc0c87d14dfb6072bab78b",
+    "assets-source/0.5/sprites/icon_oe_longpoint_spear.png": "c499c186234ac1ad5b2965b56f93c7ffc4edba54a580060072e88fe4b37b842e",
+    "assets-source/0.5/sprites/icon_oe_watch_hook.png": "9e0eaa8e9b6818cf7e1d0e8811a0f154cd1e4ae39f2d4c1d5dde0244d71f893a",
+    "assets-source/0.5/sprites/icon_oe_narrowbit_axe.png": "54b990a597581f44e21c54e8be6aa6abcd8e14ec47cd3b661bd68823b2d2a917",
+    "assets-source/0.5/sprites/icon_oe_rivet_hammer.png": "920d67cadeb3573891c96c6507d70ce89b49e4b6333d0953ed6efd3a73fd75f4",
+    "assets-source/0.5/sprites/icon_oe_counterweight_mace.png": "e7926793fb05310fd4d464df46645da2e6202d2013138409cdfe9355ae366667",
+    "assets-source/0.5/sprites/icon_oe_split_link_flail.png": "bdbc3ec143cb1055744c559f047b416ff0b74972f7331992f85b316d2554fd00",
+    "assets-source/0.5/sprites/icon_oe_seamknife.png": "9132b9534cc1f7e51206b3dce77efd01cb88ef88883fec703c600a8bb60c96c9",
+    "assets-source/0.5/sprites/icon_oe_travellers_crossbow.png": "63c726f554224bffbfe01f1ee4dfdf6072de82fd835c3b8a3050c4ff952bc998",
+    "assets-source/0.5/sprites/icon_oe_blackwood_bow.png": "0b9350a4aeda19a294c9043e83bed40ebf4188649b1fb6a21632229ba4a90628",
+    "assets-source/0.5/sprites/icon_oe_broadhead_javelins.png": "fa205080b6169c9e6e900aa0cc53fe235ed549e737281bd592f8dd83f6805cee",
+    "assets-source/0.5/sprites/icon_oe_close_cast_net.png": "7deda0c513aeabfa2b8786cb9bcbd50fe5e498aa4eddaadcb26b861e055b03f5",
+    "assets-source/0.5/sprites/icon_oe_quick_smoke_pot.png": "66b7aa2f153ec0957e476e9cfc983dc0f685e1b1db7ec38165c4a7769f28888b",
+    "mod/brushes/oe_050.brush": "13178effd0e70777282afd832abe6e9bbaa4dc9bc2f43aaed1c32b22839206a8",
+    "mod/gfx/oe_050.png": "5d754d4d5e9536424d2db8dabd0d1f981ef48126415d552926a71709018a3ec6"
+  }
+}
